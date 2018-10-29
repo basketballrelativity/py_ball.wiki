@@ -2,4 +2,4 @@ Welcome to the py_ball wiki! This wiki contains all of the documentation for map
 
 ## Table of Contents
 
-- [Endpoints](https://github.com/basketballrelativity/py_ball/wiki/Endpoints)
+- [BoxScore](https://github.com/basketballrelativity/py_ball/wiki/BoxScore)
