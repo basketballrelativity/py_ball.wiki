@@ -28,6 +28,42 @@ StartPeriod | start_period | String of an integer that corresponds to the period
 StartRange | start_range | String of an integer that corresponds to the tenths of seconds that have elapsed in the game for which the boxscore begins. Valid when **range_type** ='2'. | String of 0 or positive integer | Yes
 RangeType | range_type | **range_type** controls the type of boxscore that is returned. If using the **start_period** and **end_period** parameters, **range_type** should have a value of '0' (DNP players included) or '1' (DNP players excluded). With a **range_type** value of '2', the **start_range** and **end_range** values can be used to return a boxscore from a customized subset of the given game. | '0', '1', '2' | Yes
 
-### boxscoreadvancedv2
+#### boxscoreadvancedv2
 
-Game boxscore containing several advanced statistics
+Game boxscore containing several advanced statistics. The following tables are returned:
+
+##### PlayerStats
+
+Column | Definition
+--- | ---
+AST_PCT |
+AST_RATIO |
+AST_TOV |
+COMMENT |
+DEF_RATING |
+DREB_PCT |
+EFG_PCT |
+E_DEF_RATING |
+E_NET_RATING |
+E_OFF_RATING |
+E_PACE |
+E_USG_PCT |
+GAME_ID |
+MIN |
+NET_RATING |
+OFF_RATING |
+OREB_PCT |
+PACE |
+PIE |
+PLAYER_ID |
+PLAYER_NAME |
+REB_PCT |
+START_POSITION |
+TEAM_ABBREVIATION |
+TEAM_CITY |
+TEAM_ID |
+TM_TOV_PCT |
+TS_PCT |
+USG_PCT |
+
+##### TeamStats
