@@ -1,5 +1,3 @@
-## BoxScore
-
 This section details all endpoints accessible via the `BoxScore` class in [boxscore.py](https://github.com/basketballrelativity/py_ball/blob/master/py_ball/boxscore.py). Endpoints available include:
 
 **Endpoint** | **Description**
@@ -13,7 +11,7 @@ boxscoresummaryv2 | Game boxscore containing a summary of a particular matchup (
 boxscoretraditionalv2 | Game boxscore containing basic statistics
 boxscoreusagev2 | Game boxscore containing usage statistics and percentage
 
-### Parameters
+## Parameters
 
 The `BoxScore` endpoints all share the same parameters:
 
@@ -26,19 +24,19 @@ StartPeriod | start_period | String of an integer that corresponds to the period
 StartRange | start_range | String of an integer that corresponds to the tenths of seconds that have elapsed in the game for which the boxscore begins. Valid when **range_type** ='2'. | String of 0 or positive integer | Yes
 RangeType | range_type | **range_type** controls the type of boxscore that is returned. If using the **start_period** and **end_period** parameters, **range_type** should have a value of '0' (DNP players included) or '1' (DNP players excluded). With a **range_type** value of '2', the **start_range** and **end_range** values can be used to return a boxscore from a customized subset of the given game. | '0', '1', '2' | Yes
 
-### Features
+## Features
 
 The following table contains features returned in each table from all endpoints:
 
 Column | Definition | Endpoint/Table
 --- | --- | ---
-AST_PCT | |
-AST_RATIO | |
-AST_TOV | |
-COMMENT | |
-DEF_RATING | |
-DREB_PCT | |
-EFG_PCT | |
+[AST_PCT](https://stats.nba.com/help/glossary/#astpct) | Ratio of player assists to teammate field goals made| **boxscoreadvanced2.PlayerStats**, **boxscoreadvanced2.TeamStats**
+[AST_RATIO](https://stats.nba.com/help/glossary/#ast_ratio) | Assists per 100 possessions | **boxscoreadvanced2.PlayerStats**, **boxscoreadvanced2.TeamStats**
+[AST_TOV](https://stats.nba.com/help/glossary/#astto) | Ratio of assists to turnovers | **boxscoreadvanced2.PlayerStats**, **boxscoreadvanced2.TeamStats**
+COMMENT | Free text field for notes | **boxscoreadvanced2.PlayerStats**
+[DEF_RATING](https://stats.nba.com/help/glossary/#defrtg) | Points allowed per 100 possessions | **boxscoreadvanced2.PlayerStats**, **boxscoreadvanced2.TeamStats**
+[DREB_PCT](https://stats.nba.com/help/glossary/#drebpct) | Ratio of defensive rebounds to available defensive rebounds | **boxscoreadvanced2.PlayerStats**, **boxscoreadvanced2.TeamStats**
+[EFG_PCT](https://stats.nba.com/help/glossary/#efgpct) | Weighted field goal percentage with 3-point field goals weighted 1.5 times 2-point field goals | **boxscoreadvanced2.PlayerStats**, **boxscoreadvanced2.TeamStats**
 E_DEF_RATING | |
 E_NET_RATING | |
 E_OFF_RATING | |
