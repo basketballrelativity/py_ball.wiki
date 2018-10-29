@@ -4,16 +4,16 @@ This page contains documentation for all mapped endpoints and parameters.
 
 This section details all endpoints accessible via the `BoxScore` class in [boxscore.py](https://github.com/basketballrelativity/py_ball/blob/master/py_ball/boxscore.py). Endpoints available include:
 
-**Endpoint** | **Base URL** | **Description**
---- | --- | ---
-boxscoreadvancedv2 | http://stats.nba.com/stats/boxscoreadvancedv2/ | Game boxscore containing several advanced statistics
-boxscorefourfactorsv2 | http://stats.nba.com/stats/boxscorefourfactorsv2/ | Game boxscore containing statistics related to the Four Factors, for team and opponent
-boxscoremiscv2 | http://stats.nba.com/stats/boxscoremiscv2/ | Game boxscore containing points scored by type of change (paint, fastbreak, etc.) for team and opponent
-boxscoreplayertrackv2 | http://stats.nba.com/stats/boxscoreplayertrackv2/ | Game boxscore containing aggregated player tracking statistics
-boxscorescoringv2 | http://stats.nba.com/stats/boxscorescoringv2/ | Game boxscore containing percentage scoring statistics broken down by shot type.
-boxscoresummaryv2 | http://stats.nba.com/stats/boxscoresummaryv2/ | Game boxscore containing a summary of a particular matchup (including game metadata and results)
-boxscoretraditionalv2 | http://stats.nba.com/stats/boxscoretraditionalv2/ | Game boxscore containing basic statistics
-boxscoreusagev2 | http://stats.nba.com/stats/boxscoreusagev2/ | Game boxscore containing usage statistics and percentage
+**Endpoint** | **Description**
+--- | ---
+boxscoreadvancedv2 | Game boxscore containing several advanced statistics
+boxscorefourfactorsv2 | Game boxscore containing statistics related to the Four Factors, for team and opponent
+boxscoremiscv2 | Game boxscore containing points scored by type of change (paint, fastbreak, etc.) for team and opponent
+boxscoreplayertrackv2 | Game boxscore containing aggregated player tracking statistics
+boxscorescoringv2 | Game boxscore containing percentage scoring statistics broken down by shot type.
+boxscoresummaryv2 | Game boxscore containing a summary of a particular matchup (including game metadata and results)
+boxscoretraditionalv2 | Game boxscore containing basic statistics
+boxscoreusagev2 | Game boxscore containing usage statistics and percentage
 
 #### Parameters
 
