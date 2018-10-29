@@ -15,7 +15,7 @@ boxscoresummaryv2 | Game boxscore containing a summary of a particular matchup (
 boxscoretraditionalv2 | Game boxscore containing basic statistics
 boxscoreusagev2 | Game boxscore containing usage statistics and percentage
 
-#### Parameters
+### Parameters
 
 The `BoxScore` endpoints all share the same parameters:
 
@@ -29,6 +29,8 @@ StartRange | start_range | String of an integer that corresponds to the tenths o
 RangeType | range_type | **range_type** controls the type of boxscore that is returned. If using the **start_period** and **end_period** parameters, **range_type** should have a value of '0' (DNP players included) or '1' (DNP players excluded). With a **range_type** value of '2', the **start_range** and **end_range** values can be used to return a boxscore from a customized subset of the given game. | '0', '1', '2' | Yes
 
 ### Features
+
+The following table contains features returned in each table from all endpoints:
 
 Column | Definition | Endpoint/Table
 --- | --- | ---
