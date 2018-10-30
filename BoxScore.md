@@ -39,7 +39,7 @@ Column | Definition | Endpoint/Table
 [CFGA](https://stats.nba.com/help/glossary/#cfga) | Contested field goal attempts | **boxscoreplayertrackv2/PlayerStats**, **boxscoreplayertrackv2/TeamStats**
 [CFGM](https://stats.nba.com/help/glossary/#cfgm) | Contested field goals made | **boxscoreplayertrackv2/PlayerStats**, **boxscoreplayertrackv2/TeamStats**
 [CFG_PCT](https://stats.nba.com/help/glossary/#cfgpct) | Contested field goal percentage | **boxscoreplayertrackv2/PlayerStats**, **boxscoreplayertrackv2/TeamStats**
-COMMENT | Free text field for notes | **boxscoreadvanced2/PlayerStats**, **boxscorefourfactorsv2/sqlPlayersFourFactors**, **boxscoremiscv2.sqlPlayersMisc**, **boxscoreplayertrackv2/PlayerStats**
+COMMENT | Free text field for notes | **boxscoreadvanced2/PlayerStats**, **boxscorefourfactorsv2/sqlPlayersFourFactors**, **boxscoremiscv2.sqlPlayersMisc**, **boxscoreplayertrackv2/PlayerStats**, **boxscorescoringv2/sqlPlayersScoring**
 [DEF_RATING](https://stats.nba.com/help/glossary/#defrtg) | Points allowed per 100 possessions | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**
 [DFGA](https://stats.nba.com/help/glossary/#dfga) | Defended field goal attempts at rim | **boxscoreplayertrackv2/PlayerStats**, **boxscoreplayertrackv2/TeamStats**
 [DFGM](https://stats.nba.com/help/glossary/#dfgm) | Defended field goals made at rim | **boxscoreplayertrackv2/PlayerStats**, **boxscoreplayertrackv2/TeamStats**
@@ -56,8 +56,21 @@ E_USG_PCT | |
 [FG_PCT](https://stats.nba.com/help/glossary/#fgpct) | Field goal percentage | **boxscoreplayertrackv2/PlayerStats**, **boxscoreplayertrackv2/TeamStats**
 [FTA_RATE](https://stats.nba.com/help/glossary/#fta_rate) | Ratio of free throw attempts to field goal attempts | **boxscorefourfactorsv2/sqlPlayersFourFactors**, **boxscorefourfactorsv2/sqlTeamsFourFactors**
 [FTAST](https://stats.nba.com/help/glossary/#ft_assists) | Free throw assists | **boxscoreplayertrackv2/PlayerStats**, **boxscoreplayertrackv2/TeamStats**
-GAME_ID | Unique game identifier | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**, **boxscorefourfactorsv2/sqlPlayersFourFactors**, **boxscorefourfactorsv2/sqlTeamsFourFactors**, **boxscoremiscv2.sqlPlayersMisc**, **boxscoremiscv2.sqlTeamsMisc**, **boxscoreplayertrackv2/PlayerStats**, **boxscoreplayertrackv2/TeamStats**
-[MIN](https://stats.nba.com/help/glossary/#min) | Minutes played | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**, **boxscorefourfactorsv2/sqlPlayersFourFactors**, **boxscorefourfactorsv2/sqlTeamsFourFactors**, **boxscoremiscv2.sqlPlayersMisc**, **boxscoremiscv2.sqlTeamsMisc**, **boxscoreplayertrackv2/PlayerStats**, **boxscoreplayertrackv2/TeamStats**
+GAME_DATE_EST | Game date in YYYY-MM-DD format | **boxscoresummaryv2/GameSummary**
+GAME_ID | Unique game identifier | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**, **boxscorefourfactorsv2/sqlPlayersFourFactors**, **boxscorefourfactorsv2/sqlTeamsFourFactors**, **boxscoremiscv2.sqlPlayersMisc**, **boxscoremiscv2.sqlTeamsMisc**, **boxscoreplayertrackv2/PlayerStats**, **boxscoreplayertrackv2/TeamStats**, **boxscorescoringv2/sqlPlayersScoring**, **boxscorescoringv2/sqlTeamsScoring**, **boxscoresummaryv2/GameSummary**
+GAME_SEQUENCE | | **boxscoresummaryv2/GameSummary**
+GAME_STATUS_ID | Unique game status identifier | **boxscoresummaryv2/GameSummary**
+GAME_STATUS_TEXT | Unique game status text | **boxscoresummaryv2/GameSummary**
+GAMECODE | Unique game identifier | **boxscoresummaryv2/GameSummary**
+[MIN](https://stats.nba.com/help/glossary/#min) | Minutes played | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**, **boxscorefourfactorsv2/sqlPlayersFourFactors**, **boxscorefourfactorsv2/sqlTeamsFourFactors**, **boxscoremiscv2.sqlPlayersMisc**, **boxscoremiscv2.sqlTeamsMisc**, **boxscoreplayertrackv2/PlayerStats**, **boxscoreplayertrackv2/TeamStats**, **boxscorescoringv2/sqlPlayersScoring**, **boxscorescoringv2/sqlTeamsScoring**
+HOME_TEAM_ID | Unique identifier of the home team | **boxscoresummaryv2/GameSummary**
+LARGEST_LEAD | Largest lead in a game | **boxscoresummaryv2/OtherStats**
+LEAD_CHANGES | Number of lead changes in a game | **boxscoresummaryv2/OtherStats**
+LEAGUE_ID | Unique league identifier | **boxscoresummaryv2/OtherStats**
+LIVE_PC_TIME | Current game time | **boxscoresummaryv2/GameSummary**
+LIVE_PERIOD | Current game period | **boxscoresummaryv2/GameSummary**
+LIVE_PERIOD_TIME_BCAST | Current game period, time, and broadcast | **boxscoresummaryv2/GameSummary**
+NATL_TV_BROADCASTER_ABBREVIATION | TV broadcaster abbreviation | **boxscoresummaryv2/GameSummary**
 [NET_RATING](https://stats.nba.com/help/glossary/#netrtg) | Point differential per 100 possessions | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**
 [OFF_RATING](https://stats.nba.com/help/glossary/#offrtg) | Points scored per 100 possessions | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**
 [OPP_EFG_PCT](https://stats.nba.com/help/glossary/#opp_efgpct) | Opponent weighted field goal percentage with 3-point field goals weighted 1.5 times 2-point field goals | **boxscorefourfactorsv2/sqlPlayersFourFactors**, **boxscorefourfactorsv2/sqlTeamsFourFactors**
@@ -72,28 +85,50 @@ GAME_ID | Unique game identifier | **boxscoreadvanced2/PlayerStats**, **boxscore
 [OREB_PCT](https://stats.nba.com/help/glossary/#orebpct) | Ratio of offensive rebounds to available offensive rebounds | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**, **boxscorefourfactorsv2/sqlPlayersFourFactors**, **boxscorefourfactorsv2/sqlTeamsFourFactors**
 [PACE](https://stats.nba.com/help/glossary/#pace) | Possessions per 48 minutes | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**
 [PASS](https://stats.nba.com/help/glossary/#pass) | Passes made or received | **boxscoreplayertrackv2/PlayerStats**, **boxscoreplayertrackv2/TeamStats**
+[PCT_AST_2PM](https://stats.nba.com/help/glossary/#2fgm_pctast) | % of two-point field goals made that are assisted | **boxscorescoringv2/sqlPlayersScoring**, **boxscorescoringv2/sqlTeamsScoring**
+[PCT_AST_3PM](https://stats.nba.com/help/glossary/#3fgm_pctast) | % of three-point field goals made that are assisted | **boxscorescoringv2/sqlPlayersScoring**, **boxscorescoringv2/sqlTeamsScoring**
+[PCT_AST_FGM](https://stats.nba.com/help/glossary/#fgm_pctast) | % of field goals made that are assisted | **boxscorescoringv2/sqlPlayersScoring**, **boxscorescoringv2/sqlTeamsScoring**
+[PCT_FGA_2PT](https://stats.nba.com/help/glossary/#pctfga_2pt) | % of field goals attempted that are two-point field goal attempts | **boxscorescoringv2/sqlPlayersScoring**, **boxscorescoringv2/sqlTeamsScoring**
+[PCT_FGA_3PT](https://stats.nba.com/help/glossary/#pctfga_3pt) | % of field goals attempted that are three-point field goal attempts | **boxscorescoringv2/sqlPlayersScoring**, **boxscorescoringv2/sqlTeamsScoring**
+[PCT_PTS_2PT](https://stats.nba.com/help/glossary/#pctpts_2pt) | % of points that are from two-point field goals | **boxscorescoringv2/sqlPlayersScoring**, **boxscorescoringv2/sqlTeamsScoring**
+[PCT_PTS_2PT_MR](https://stats.nba.com/help/glossary/#pctpts_2pt_mr) | % of points that are from mid-range field goals | **boxscorescoringv2/sqlPlayersScoring**, **boxscorescoringv2/sqlTeamsScoring**
+[PCT_PTS_3PT](https://stats.nba.com/help/glossary/#pctpts_3pt) | % of points that are from three-point field goals | **boxscorescoringv2/sqlPlayersScoring**, **boxscorescoringv2/sqlTeamsScoring**
+[PCT_PTS_FB](https://stats.nba.com/help/glossary/#pctpts_fbps) | % of points that are from fast break opportunities | **boxscorescoringv2/sqlPlayersScoring**, **boxscorescoringv2/sqlTeamsScoring**
+[PCT_PTS_FT](https://stats.nba.com/help/glossary/#pctpts_ft) | % of points that are from free throws | **boxscorescoringv2/sqlPlayersScoring**, **boxscorescoringv2/sqlTeamsScoring**
+[PCT_PTS_OFF_TOV](https://stats.nba.com/help/glossary/#pctpts_off_to) | % of points that are off turnovers | **boxscorescoringv2/sqlPlayersScoring**, **boxscorescoringv2/sqlTeamsScoring**
+[PCT_PTS_PAINT](https://stats.nba.com/help/glossary/#pctpts_pitp) | % of points that are from the paint | **boxscorescoringv2/sqlPlayersScoring**, **boxscorescoringv2/sqlTeamsScoring**
+[PCT_UAST_2PM](https://stats.nba.com/help/glossary/#2fgm_pctuast) | % of two-point field goals made that are unassisted | **boxscorescoringv2/sqlPlayersScoring**, **boxscorescoringv2/sqlTeamsScoring**
+[PCT_UAST_3PM](https://stats.nba.com/help/glossary/#3fgm_pctuast) | % of three-point field goals made that are unassisted | **boxscorescoringv2/sqlPlayersScoring**, **boxscorescoringv2/sqlTeamsScoring**
+[PCT_UAST_FGM](https://stats.nba.com/help/glossary/#fgm_pctuast) | % of field goals made that are unassisted | **boxscorescoringv2/sqlPlayersScoring**, **boxscorescoringv2/sqlTeamsScoring**
 [PF](https://stats.nba.com/help/glossary/#pf) | Personal fouls | **boxscoremiscv2.sqlPlayersMisc**, **boxscoremiscv2.sqlTeamsMisc**
 [PFD](https://stats.nba.com/help/glossary/#pfd) | Personal fouls drawn | **boxscoremiscv2.sqlPlayersMisc**, **boxscoremiscv2.sqlTeamsMisc**
 [PIE](https://stats.nba.com/help/glossary/#pie) | Player Impact Estimate | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**
-PLAYER_ID | Unique player identifier | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**, **boxscorefourfactorsv2/sqlPlayersFourFactors**, **boxscoremiscv2.sqlPlayersMisc**, **boxscoreplayertrackv2/PlayerStats**
-PLAYER_NAME | Player first and last name | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**, **boxscorefourfactorsv2/sqlPlayersFourFactors**, **boxscoremiscv2.sqlPlayersMisc**, **boxscoreplayertrackv2/PlayerStats**
-[PTS_2ND_CHANCE](https://stats.nba.com/help/glossary/#2nd_pts) | Second chance points | **boxscoremiscv2.sqlPlayersMisc**, **boxscoremiscv2.sqlTeamsMisc**
-[PTS_FB](https://stats.nba.com/help/glossary/#fbps) | Fast break points | **boxscoremiscv2.sqlPlayersMisc**, **boxscoremiscv2.sqlTeamsMisc**
+PLAYER_ID | Unique player identifier | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**, **boxscorefourfactorsv2/sqlPlayersFourFactors**, **boxscoremiscv2.sqlPlayersMisc**, **boxscoreplayertrackv2/PlayerStats**, **boxscorescoringv2/sqlPlayersScoring**
+PLAYER_NAME | Player first and last name | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**, **boxscorefourfactorsv2/sqlPlayersFourFactors**, **boxscoremiscv2.sqlPlayersMisc**, **boxscoreplayertrackv2/PlayerStats**, **boxscorescoringv2/sqlPlayersScoring**
+[PTS_2ND_CHANCE](https://stats.nba.com/help/glossary/#2nd_pts) | Second chance points | **boxscoremiscv2.sqlPlayersMisc**, **boxscoremiscv2.sqlTeamsMisc**, **boxscoresummaryv2/OtherStats**
+[PTS_FB](https://stats.nba.com/help/glossary/#fbps) | Fast break points | **boxscoremiscv2.sqlPlayersMisc**, **boxscoremiscv2.sqlTeamsMisc**, **boxscoresummaryv2/OtherStats**
+[PTS_OFF_TO](https://stats.nba.com/help/glossary/#pts_off_to) | Points off turnovers | **boxscoresummaryv2/OtherStats**
 [PTS_OFF_TOV](https://stats.nba.com/help/glossary/#pts_off_to) | Points off turnovers | **boxscoremiscv2.sqlPlayersMisc**, **boxscoremiscv2.sqlTeamsMisc**
-[PTS_PAINT](https://stats.nba.com/help/glossary/#pitp) | Points in the paint | **boxscoremiscv2.sqlPlayersMisc**, **boxscoremiscv2.sqlTeamsMisc**
+[PTS_PAINT](https://stats.nba.com/help/glossary/#pitp) | Points in the paint | **boxscoremiscv2.sqlPlayersMisc**, **boxscoremiscv2.sqlTeamsMisc**, **boxscoresummaryv2/OtherStats**
 [RBC](https://stats.nba.com/help/glossary/#reb_chances) | Rebound chances | **boxscoreplayertrackv2/PlayerStats**, **boxscoreplayertrackv2/TeamStats**
 [REB_PCT](https://stats.nba.com/help/glossary/#rebpct) | Ratio of rebounds to available rebounds | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**
 [SAST](https://stats.nba.com/help/glossary/#sast) | Screen assists | **boxscoreplayertrackv2/PlayerStats**, **boxscoreplayertrackv2/TeamStats**
+SEASON | Current season | **boxscoresummaryv2/GameSummary**
 [SPD](https://stats.nba.com/help/glossary/#avg_speed) | Speed in MPH of all movement | **boxscoreplayertrackv2/PlayerStats**
-START_POSITION | Starting position of player | **boxscoreadvanced2/PlayerStats**, **boxscorefourfactorsv2/sqlPlayersFourFactors**, **boxscoremiscv2.sqlPlayersMisc**, **boxscoreplayertrackv2/PlayerStats**
+START_POSITION | Starting position of player | **boxscoreadvanced2/PlayerStats**, **boxscorefourfactorsv2/sqlPlayersFourFactors**, **boxscoremiscv2.sqlPlayersMisc**, **boxscoreplayertrackv2/PlayerStats**, **boxscorescoringv2/sqlPlayersScoring**
 [TCHS](https://stats.nba.com/help/glossary/#touches) | Touches | **boxscoreplayertrackv2/PlayerStats**, **boxscoreplayertrackv2/TeamStats**
-TEAM_ABBREVIATION | Abbreviated team identifier | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**, **boxscorefourfactorsv2/sqlPlayersFourFactors**, **boxscorefourfactorsv2/sqlTeamsFourFactors**, **boxscoremiscv2.sqlPlayersMisc**, **boxscoremiscv2.sqlTeamsMisc**, **boxscoreplayertrackv2/PlayerStats**, **boxscoreplayertrackv2/TeamStats**
-TEAM_CITY | Team city | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**, **boxscorefourfactorsv2/sqlPlayersFourFactors**, **boxscorefourfactorsv2/sqlTeamsFourFactors**, **boxscoremiscv2.sqlPlayersMisc**, **boxscoremiscv2.sqlTeamsMisc**, **boxscoreplayertrackv2/PlayerStats**, **boxscoreplayertrackv2/TeamStats**
-TEAM_ID | Unique team identifier | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**, **boxscorefourfactorsv2/sqlPlayersFourFactors**, **boxscorefourfactorsv2/sqlTeamsFourFactors**, **boxscoremiscv2.sqlPlayersMisc**, **boxscoremiscv2.sqlTeamsMisc**, **boxscoreplayertrackv2/PlayerStats**, **boxscoreplayertrackv2/TeamStats**
-TEAM_NAME | Team name | **boxscoreadvanced2/TeamStats**, **boxscorefourfactorsv2/sqlTeamsFourFactors**, **boxscoremiscv2.sqlTeamsMisc**, **boxscoreplayertrackv2/TeamStats**
+TEAM_ABBREVIATION | Abbreviated team identifier | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**, **boxscorefourfactorsv2/sqlPlayersFourFactors**, **boxscorefourfactorsv2/sqlTeamsFourFactors**, **boxscoremiscv2.sqlPlayersMisc**, **boxscoremiscv2.sqlTeamsMisc**, **boxscoreplayertrackv2/PlayerStats**, **boxscoreplayertrackv2/TeamStats**, **boxscorescoringv2/sqlPlayersScoring**, **boxscorescoringv2/sqlTeamsScoring**, **boxscoresummaryv2/OtherStats**
+TEAM_CITY | Team city | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**, **boxscorefourfactorsv2/sqlPlayersFourFactors**, **boxscorefourfactorsv2/sqlTeamsFourFactors**, **boxscoremiscv2.sqlPlayersMisc**, **boxscoremiscv2.sqlTeamsMisc**, **boxscoreplayertrackv2/PlayerStats**, **boxscoreplayertrackv2/TeamStats**, **boxscorescoringv2/sqlPlayersScoring**, **boxscorescoringv2/sqlTeamsScoring**, **boxscoresummaryv2/OtherStats**
+TEAM_ID | Unique team identifier | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**, **boxscorefourfactorsv2/sqlPlayersFourFactors**, **boxscorefourfactorsv2/sqlTeamsFourFactors**, **boxscoremiscv2.sqlPlayersMisc**, **boxscoremiscv2.sqlTeamsMisc**, **boxscoreplayertrackv2/PlayerStats**, **boxscoreplayertrackv2/TeamStats**, **boxscorescoringv2/sqlPlayersScoring**, **boxscorescoringv2/sqlTeamsScoring**, **boxscoresummaryv2/OtherStats**
+TEAM_NAME | Team name | **boxscoreadvanced2/TeamStats**, **boxscorefourfactorsv2/sqlTeamsFourFactors**, **boxscoremiscv2.sqlTeamsMisc**, **boxscoreplayertrackv2/TeamStats**, **boxscorescoringv2/sqlTeamsScoring**
+[TEAM_REBOUNDS](https://stats.nba.com/help/glossary/#reb) | Team rebounds | **boxscoresummaryv2/OtherStats**
+TEAM_TURNOVERS | Turnovers attributed to the team | **boxscoresummaryv2/OtherStats**
+TIMES_TIED | Number of times the game is tied | **boxscoresummaryv2/OtherStats**
+[TOTAL_TURNOVERS]((https://stats.nba.com/help/glossary/#tov)) | Total turnovers of the team | **boxscoresummaryv2/OtherStats**
 [TM_TOV_PCT](https://stats.nba.com/help/glossary/#tovpct) | Ratio of turnovers to possessions | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**, **boxscorefourfactorsv2/sqlPlayersFourFactors**, **boxscorefourfactorsv2/sqlTeamsFourFactors**
 [TS_PCT](https://stats.nba.com/help/glossary/#tspct) | Shooting percentage accounting for free throws and three-point field goals | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**
 UFGA | Uncontested field goal attempts | **boxscoreplayertrackv2/PlayerStats**, **boxscoreplayertrackv2/TeamStats**
 UFGM | Uncontested field goals made | **boxscoreplayertrackv2/PlayerStats**, **boxscoreplayertrackv2/TeamStats**
 UFG_PCT | Uncontested field goal percentage | **boxscoreplayertrackv2/PlayerStats**, **boxscoreplayertrackv2/TeamStats**
 [USG_PCT](https://stats.nba.com/help/glossary/#usgpct) | Ratio of plays used to possessions | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**
+VISITOR_TEAM_ID | Unique identifier of the visiting team | **boxscoresummaryv2/GameSummary**
