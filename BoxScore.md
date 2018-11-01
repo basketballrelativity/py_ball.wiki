@@ -50,11 +50,11 @@ COMMENT | Free text field for notes | **boxscoreadvanced2/PlayerStats**, **boxsc
 [DREB](https://stats.nba.com/help/glossary/#dreb) | Defensive rebounds | **boxscoretraditionalv2/PlayerStats**, **boxscoretraditionalv2/TeamStats**, **boxscoretraditionalv2/TeamStarterBenchStats**
 [DREB_PCT](https://stats.nba.com/help/glossary/#drebpct) | Ratio of defensive rebounds to available defensive rebounds | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**
 [EFG_PCT](https://stats.nba.com/help/glossary/#efgpct) | Weighted field goal percentage with 3-point field goals weighted 1.5 times 2-point field goals | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**, **boxscorefourfactorsv2/sqlPlayersFourFactors**, **boxscorefourfactorsv2/sqlTeamsFourFactors**
-E_DEF_RATING | |
-E_NET_RATING | |
-E_OFF_RATING | |
-E_PACE | |
-E_USG_PCT | |
+E_DEF_RATING | | **boxscoreadvancedv2/PlayerStats**, **boxscoreadvancedv2/TeamStats**
+E_NET_RATING | | **boxscoreadvancedv2/PlayerStats**, **boxscoreadvancedv2/TeamStats**
+E_OFF_RATING | | **boxscoreadvancedv2/PlayerStats**, **boxscoreadvancedv2/TeamStats**
+E_PACE | | **boxscoreadvancedv2/PlayerStats**, **boxscoreadvancedv2/TeamStats**
+E_USG_PCT | | **boxscoreadvancedv2/PlayerStats**, **boxscoreadvancedv2/TeamStats**
 FIRST_NAME | First name | **boxscoresummaryv2/Officials**, **boxscoresummaryv2/InactivePlayers**
 [FG_PCT](https://stats.nba.com/help/glossary/#fgpct) | Field goal percentage | **boxscoreplayertrackv2/PlayerStats**, **boxscoreplayertrackv2/TeamStats**
 [FG3A](https://stats.nba.com/help/glossary/#3pa) | Attempted three-point field goals | **boxscoretraditionalv2/PlayerStats**, **boxscoretraditionalv2/TeamStats**, **boxscoretraditionalv2/TeamStarterBenchStats**
