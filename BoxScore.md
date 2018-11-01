@@ -34,7 +34,7 @@ Column | Definition | Endpoint/Table
 [AST_PCT](https://stats.nba.com/help/glossary/#astpct) | Ratio of player assists to teammate field goals made| **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**
 [AST_RATIO](https://stats.nba.com/help/glossary/#ast_ratio) | Assists per 100 possessions | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**
 [AST_TOV](https://stats.nba.com/help/glossary/#astto) | Ratio of assists to turnovers | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**
-ATTENDANCE | Official game attendance | ****boxscoresummaryv2/GameInfo**
+ATTENDANCE | Official game attendance | **boxscoresummaryv2/GameInfo**
 [BLK](https://stats.nba.com/help/glossary/#blk) | Blocks | **boxscoremiscv2.sqlPlayersMisc**, **boxscoremiscv2.sqlTeamsMisc**, **boxscoretraditionalv2/PlayerStats**, **boxscoretraditionalv2/TeamStats**, **boxscoretraditionalv2/TeamStarterBenchStats**
 [BLKA](https://stats.nba.com/help/glossary/#blka) | Blocks against | **boxscoremiscv2.sqlPlayersMisc**, **boxscoremiscv2.sqlTeamsMisc**
 [CFGA](https://stats.nba.com/help/glossary/#cfga) | Contested field goal attempts | **boxscoreplayertrackv2/PlayerStats**, **boxscoreplayertrackv2/TeamStats**
