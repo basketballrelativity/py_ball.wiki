@@ -139,14 +139,14 @@ The following features are common to all tables in the **homepagev2** endpoint.
 
 Column | Definition | Endpoint/Table
 --- | --- | ---
-JERSEY_NUM | | **homepagev2/HomePageStat1**, **homepagev2/HomePageStat2**, **homepagev2/HomePageStat3**, **homepagev2/HomePageStat4**, **homepagev2/HomePageStat5**, **homepagev2/HomePageStat6**, **homepagev2/HomePageStat7**, **homepagev2/HomePageStat8**
-PLAYER | | **homepagev2/HomePageStat1**, **homepagev2/HomePageStat2**, **homepagev2/HomePageStat3**, **homepagev2/HomePageStat4**, **homepagev2/HomePageStat5**, **homepagev2/HomePageStat6**, **homepagev2/HomePageStat7**, **homepagev2/HomePageStat8**
-PLAYER_ID | | **homepagev2/HomePageStat1**, **homepagev2/HomePageStat2**, **homepagev2/HomePageStat3**, **homepagev2/HomePageStat4**, **homepagev2/HomePageStat5**, **homepagev2/HomePageStat6**, **homepagev2/HomePageStat7**, **homepagev2/HomePageStat8**
-PLAYER_POSITION | | **homepagev2/HomePageStat1**, **homepagev2/HomePageStat2**, **homepagev2/HomePageStat3**, **homepagev2/HomePageStat4**, **homepagev2/HomePageStat5**, **homepagev2/HomePageStat6**, **homepagev2/HomePageStat7**, **homepagev2/HomePageStat8**
-RANK | | **homepagev2/HomePageStat1**, **homepagev2/HomePageStat2**, **homepagev2/HomePageStat3**, **homepagev2/HomePageStat4**, **homepagev2/HomePageStat5**, **homepagev2/HomePageStat6**, **homepagev2/HomePageStat7**, **homepagev2/HomePageStat8**
-TEAM_ABBREVIATION | | **homepagev2/HomePageStat1**, **homepagev2/HomePageStat2**, **homepagev2/HomePageStat3**, **homepagev2/HomePageStat4**, **homepagev2/HomePageStat5**, **homepagev2/HomePageStat6**, **homepagev2/HomePageStat7**, **homepagev2/HomePageStat8**
-TEAM_ID | | **homepagev2/HomePageStat1**, **homepagev2/HomePageStat2**, **homepagev2/HomePageStat3**, **homepagev2/HomePageStat4**, **homepagev2/HomePageStat5**, **homepagev2/HomePageStat6**, **homepagev2/HomePageStat7**, **homepagev2/HomePageStat8**
-TEAM_NAME | | **homepagev2/HomePageStat1**, **homepagev2/HomePageStat2**, **homepagev2/HomePageStat3**, **homepagev2/HomePageStat4**, **homepagev2/HomePageStat5**, **homepagev2/HomePageStat6**, **homepagev2/HomePageStat7**, **homepagev2/HomePageStat8**
+JERSEY_NUM | Jersey number | **homepagev2/HomePageStat1**, **homepagev2/HomePageStat2**, **homepagev2/HomePageStat3**, **homepagev2/HomePageStat4**, **homepagev2/HomePageStat5**, **homepagev2/HomePageStat6**, **homepagev2/HomePageStat7**, **homepagev2/HomePageStat8**
+PLAYER | Player full name | **homepagev2/HomePageStat1**, **homepagev2/HomePageStat2**, **homepagev2/HomePageStat3**, **homepagev2/HomePageStat4**, **homepagev2/HomePageStat5**, **homepagev2/HomePageStat6**, **homepagev2/HomePageStat7**, **homepagev2/HomePageStat8**
+PLAYER_ID | Unique player identifier | **homepagev2/HomePageStat1**, **homepagev2/HomePageStat2**, **homepagev2/HomePageStat3**, **homepagev2/HomePageStat4**, **homepagev2/HomePageStat5**, **homepagev2/HomePageStat6**, **homepagev2/HomePageStat7**, **homepagev2/HomePageStat8**
+PLAYER_POSITION | Player position | **homepagev2/HomePageStat1**, **homepagev2/HomePageStat2**, **homepagev2/HomePageStat3**, **homepagev2/HomePageStat4**, **homepagev2/HomePageStat5**, **homepagev2/HomePageStat6**, **homepagev2/HomePageStat7**, **homepagev2/HomePageStat8**
+RANK | Rank by `StatType` statistic | **homepagev2/HomePageStat1**, **homepagev2/HomePageStat2**, **homepagev2/HomePageStat3**, **homepagev2/HomePageStat4**, **homepagev2/HomePageStat5**, **homepagev2/HomePageStat6**, **homepagev2/HomePageStat7**, **homepagev2/HomePageStat8**
+TEAM_ABBREVIATION | Abbreviated team name | **homepagev2/HomePageStat1**, **homepagev2/HomePageStat2**, **homepagev2/HomePageStat3**, **homepagev2/HomePageStat4**, **homepagev2/HomePageStat5**, **homepagev2/HomePageStat6**, **homepagev2/HomePageStat7**, **homepagev2/HomePageStat8**
+TEAM_ID | Unique team identifier | **homepagev2/HomePageStat1**, **homepagev2/HomePageStat2**, **homepagev2/HomePageStat3**, **homepagev2/HomePageStat4**, **homepagev2/HomePageStat5**, **homepagev2/HomePageStat6**, **homepagev2/HomePageStat7**, **homepagev2/HomePageStat8**
+TEAM_NAME | Team name | **homepagev2/HomePageStat1**, **homepagev2/HomePageStat2**, **homepagev2/HomePageStat3**, **homepagev2/HomePageStat4**, **homepagev2/HomePageStat5**, **homepagev2/HomePageStat6**, **homepagev2/HomePageStat7**, **homepagev2/HomePageStat8**
 
 The following features are returned for a given `StatType` value:
 
@@ -195,13 +195,13 @@ The following features are common to multiple tables in the **leaderstiles** end
 
 Column | Definition | Endpoint/Table
 --- | --- | ---
-PLAYER | | **leaderstiles/LeadersTiles**, **leaderstiles/AllTimeSeasonHigh**, **leaderstiles/LastSeasonHigh**, **leaderstiles/LowSeasonHigh**
-PLAYER_ID | | **leaderstiles/LeadersTiles**, **leaderstiles/AllTimeSeasonHigh**, **leaderstiles/LastSeasonHigh**, **leaderstiles/LowSeasonHigh**
-RANK | | **leaderstiles/LeadersTiles**, **leaderstiles/LastSeasonHigh**
-SEASON_YEAR | | **leaderstiles/AllTimeSeasonHigh**, **leaderstiles/LowSeasonHigh**
-TEAM_ABBREVIATION | | **leaderstiles/LeadersTiles**, **leaderstiles/AllTimeSeasonHigh**, **leaderstiles/LastSeasonHigh**, **leaderstiles/LowSeasonHigh**
-TEAM_ID | | **leaderstiles/LeadersTiles**, **leaderstiles/AllTimeSeasonHigh**, **leaderstiles/LastSeasonHigh**, **leaderstiles/LowSeasonHigh**
-TEAM_NAME | | **leaderstiles/LeadersTiles**, **leaderstiles/AllTimeSeasonHigh**, **leaderstiles/LastSeasonHigh**, **leaderstiles/LowSeasonHigh**
+PLAYER | Player full name | **leaderstiles/LeadersTiles**, **leaderstiles/AllTimeSeasonHigh**, **leaderstiles/LastSeasonHigh**, **leaderstiles/LowSeasonHigh**
+PLAYER_ID | Unique player identifier | **leaderstiles/LeadersTiles**, **leaderstiles/AllTimeSeasonHigh**, **leaderstiles/LastSeasonHigh**, **leaderstiles/LowSeasonHigh**
+RANK | Rank by `Stat` statistic | **leaderstiles/LeadersTiles**, **leaderstiles/LastSeasonHigh**
+SEASON_YEAR | String of a two-year season year in a YYYY-ZZ format, where the ZZ are the last two digits of the following year. For example, '2017-18' is a valid value of season_year and represents the 2017-18 NBA season | **leaderstiles/AllTimeSeasonHigh**, **leaderstiles/LowSeasonHigh**
+TEAM_ABBREVIATION | Abbreviated team name | **leaderstiles/LeadersTiles**, **leaderstiles/AllTimeSeasonHigh**, **leaderstiles/LastSeasonHigh**, **leaderstiles/LowSeasonHigh**
+TEAM_ID | Unique team identifier | **leaderstiles/LeadersTiles**, **leaderstiles/AllTimeSeasonHigh**, **leaderstiles/LastSeasonHigh**, **leaderstiles/LowSeasonHigh**
+TEAM_NAME | Team name | **leaderstiles/LeadersTiles**, **leaderstiles/AllTimeSeasonHigh**, **leaderstiles/LastSeasonHigh**, **leaderstiles/LowSeasonHigh**
 
 The following features are returned for a given `Stat` value:
 
@@ -275,7 +275,7 @@ EFF | Efficiency | **leagueleaders/LeagueLeaders**
 [GP](https://stats.nba.com/help/glossary/#gp) | Games played | **leagueleaders/LeagueLeaders**
 [MIN](https://stats.nba.com/help/glossary/#min) | Minutes played | **leagueleaders/LeagueLeaders**
 [OREB](https://stats.nba.com/help/glossary/#oreb) | Offensive rebounds | **leagueleaders/LeagueLeaders**
-PLAYER | Player first and last name | **leagueleaders/LeagueLeaders**
+PLAYER | Player full name | **leagueleaders/LeagueLeaders**
 PLAYER_ID | Unique player identifier | **leagueleaders/LeagueLeaders**
 [PTS](https://stats.nba.com/help/glossary/#pts) | Points scored | **leagueleaders/LeagueLeaders**
 RANK | Rank by `StatCategory` statistic | **leagueleaders/LeagueLeaders**
