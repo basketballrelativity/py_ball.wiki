@@ -175,3 +175,80 @@ Column | Definition | Endpoint/Table
 [PIE](https://stats.nba.com/help/glossary/#pie) | Player Impact Estimate | **homepagev2/HomePageStat4**
 [REB_PCT](https://stats.nba.com/help/glossary/#rebpct) | Ratio of rebounds to available rebounds | **homepagev2/HomePageStat5**
 [TS_PCT](https://stats.nba.com/help/glossary/#tspct) | Shooting percentage accounting for free throws and three-point field goals | **homepagev2/HomePageStat7**
+
+#### StatType = 'Tracking'
+
+Column | Definition | Endpoint/Table
+--- | --- | ---
+[REB_CONTEST](https://stats.nba.com/help/glossary/#contested_reb) | Number of contested rebounds | **homepagev2/HomePageStat6**
+[AST_POINTS_CREATED](https://stats.nba.com/help/glossary/#ast_pts_created) | Points created through assists | **homepagev2/HomePageStat2**
+[PULL_UP_PTS](https://stats.nba.com/help/glossary/#pull_up_pts) | Points off a pull up | **homepagev2/HomePageStat8**
+[DRIVES](https://stats.nba.com/help/glossary/#drives) | Number of times a player attacks the basket | **homepagev2/HomePageStat3**
+[DIST_MILES](https://stats.nba.com/help/glossary/#dist_miles) | Distance traveled in miles | **homepagev2/HomePageStat1**
+[NUM_TOUCHES](https://stats.nba.com/help/glossary/#touches) | Number of times the ball is possessed | **homepagev2/HomePageStat4**
+[POST_TOUCHES](https://stats.nba.com/help/glossary/#post_touches) | Number of times the ball is possessed | **homepagev2/HomePageStat5**
+[CATCH_SHOOT_PTS](https://stats.nba.com/help/glossary/#catch_shoot_pts) | Points off a catch and shoot | **homepagev2/HomePageStat7**
+
+### leaderstiles
+
+The following features are common to multiple tables in the **leaderstiles** endpoint.
+
+Column | Definition | Endpoint/Table
+--- | --- | ---
+PLAYER | | **leaderstiles/LeadersTiles**, **leaderstiles/AllTimeSeasonHigh**, **leaderstiles/LastSeasonHigh**, **leaderstiles/LowSeasonHigh**
+PLAYER_ID | | **leaderstiles/LeadersTiles**, **leaderstiles/AllTimeSeasonHigh**, **leaderstiles/LastSeasonHigh**, **leaderstiles/LowSeasonHigh**
+RANK | | **leaderstiles/LeadersTiles**, **leaderstiles/LastSeasonHigh**
+SEASON_YEAR | | **leaderstiles/AllTimeSeasonHigh**, **leaderstiles/LowSeasonHigh**
+TEAM_ABBREVIATION | | **leaderstiles/LeadersTiles**, **leaderstiles/AllTimeSeasonHigh**, **leaderstiles/LastSeasonHigh**, **leaderstiles/LowSeasonHigh**
+TEAM_ID | | **leaderstiles/LeadersTiles**, **leaderstiles/AllTimeSeasonHigh**, **leaderstiles/LastSeasonHigh**, **leaderstiles/LowSeasonHigh**
+TEAM_NAME | | **leaderstiles/LeadersTiles**, **leaderstiles/AllTimeSeasonHigh**, **leaderstiles/LastSeasonHigh**, **leaderstiles/LowSeasonHigh**
+
+The following features are returned for a given `Stat` value:
+
+#### Stat = 'PTS'
+
+Column | Definition | Endpoint/Table
+--- | --- | ---
+[PTS](https://stats.nba.com/help/glossary/#pts) | Points scored | **leaderstiles/LeadersTiles**, **leaderstiles/AllTimeSeasonHigh**, **leaderstiles/LastSeasonHigh**, **leaderstiles/LowSeasonHigh**
+
+#### Stat = 'REB'
+
+Column | Definition | Endpoint/Table
+--- | --- | ---
+[REB](https://stats.nba.com/help/glossary/#reb) | Rebounds | **leaderstiles/LeadersTiles**, **leaderstiles/AllTimeSeasonHigh**, **leaderstiles/LastSeasonHigh**, **leaderstiles/LowSeasonHigh**
+
+#### Stat = 'AST'
+
+Column | Definition | Endpoint/Table
+--- | --- | ---
+[AST](https://stats.nba.com/help/glossary/#ast) | Assists | **leaderstiles/LeadersTiles**, **leaderstiles/AllTimeSeasonHigh**, **leaderstiles/LastSeasonHigh**, **leaderstiles/LowSeasonHigh**
+
+#### Stat = 'FG_PCT'
+
+Column | Definition | Endpoint/Table
+--- | --- | ---
+[FG_PCT](https://stats.nba.com/help/glossary/#fgpct) | Field goal percentage | **leaderstiles/LeadersTiles**, **leaderstiles/AllTimeSeasonHigh**, **leaderstiles/LastSeasonHigh**, **leaderstiles/LowSeasonHigh**
+
+#### Stat = 'FT_PCT'
+
+Column | Definition | Endpoint/Table
+--- | --- | ---
+[FT_PCT](https://stats.nba.com/help/glossary/#ftpct) | Free throw percentage | **leaderstiles/LeadersTiles**, **leaderstiles/AllTimeSeasonHigh**, **leaderstiles/LastSeasonHigh**, **leaderstiles/LowSeasonHigh**
+
+#### Stat = 'FG3_PCT'
+
+Column | Definition | Endpoint/Table
+--- | --- | ---
+[FG3_PCT](https://stats.nba.com/help/glossary/#3ppct) | Three-point field goal percentage | **leaderstiles/LeadersTiles**, **leaderstiles/AllTimeSeasonHigh**, **leaderstiles/LastSeasonHigh**, **leaderstiles/LowSeasonHigh**
+
+#### Stat = 'STL'
+
+Column | Definition | Endpoint/Table
+--- | --- | ---
+[STL](https://stats.nba.com/help/glossary/#stl) | Steals | **leaderstiles/LeadersTiles**, **leaderstiles/AllTimeSeasonHigh**, **leaderstiles/LastSeasonHigh**, **leaderstiles/LowSeasonHigh**
+
+#### Stat = 'BLK'
+
+Column | Definition | Endpoint/Table
+--- | --- | ---
+[BLK](https://stats.nba.com/help/glossary/#blk) | Blocks | **leaderstiles/LeadersTiles**, **leaderstiles/AllTimeSeasonHigh**, **leaderstiles/LastSeasonHigh**, **leaderstiles/LowSeasonHigh**
