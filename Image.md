@@ -4,6 +4,7 @@ This section details all the images accessible via the `Headshot` and 'Logo' cla
 --- | --- | ---
 Headshot | Headshot images of players | NBA, WNBA
 Logo | Logo images | NBA*, WNBA
+
 *NBA logos are available historically
 
 ## Parameters
@@ -20,4 +21,4 @@ season_year | String of a two-year season year in a YYYY-ZZ format, where the ZZ
 
 ## Features
 
-Each class returns an object with a `self.image` object corresponding to a PNG image in memory.
+Each class contains a `self.image` object, a PNG of the desired image in memory.
