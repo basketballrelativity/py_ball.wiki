@@ -23,8 +23,7 @@ SeasonType | season_type | String indicating the type of season for which data i
 PlayerOrTeam | player_or_team | String indicating whether data returned is for 'Player' or 'Team' leaders | 'Player', 'Team' | All
 GameScope | game_scope | String indicating the period of time for which data is desired | 'Season', 'Last 10', 'Yesterday', 'Finals' | All
 PlayerScope | player_scope | String indicating the type of players for which data is desired | 'All Players', 'Rookies' | All
-PerMode | per_mode | String indicating the rate of the statistics to be returned | 'Totals', 'PerGame', 'Per48' |
- leagueleaders
+PerMode | per_mode | String indicating the rate of the statistics to be returned | 'Totals', 'PerGame', 'Per48' | leagueleaders
 Scope | scope | String indicating the type of players for which data is desired. This is nearly identical to **player_scope** above, but for the 'leagueleaders' endpoint | 'S' (All players), 'Rookies' | leagueleaders
 
 ## Features
