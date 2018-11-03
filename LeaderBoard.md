@@ -252,3 +252,34 @@ Column | Definition | Endpoint/Table
 Column | Definition | Endpoint/Table
 --- | --- | ---
 [BLK](https://stats.nba.com/help/glossary/#blk) | Blocks | **leaderstiles/LeadersTiles**, **leaderstiles/AllTimeSeasonHigh**, **leaderstiles/LastSeasonHigh**, **leaderstiles/LowSeasonHigh**
+
+### leagueleaders
+
+The following features are common to all tables in the **leagueleaders** endpoint.
+
+Column | Definition | Endpoint/Table
+--- | --- | ---
+[AST](https://stats.nba.com/help/glossary/#ast) | Assists | **leagueleaders/LeagueLeaders**
+[BLK](https://stats.nba.com/help/glossary/#blk) | Blocks | **leagueleaders/LeagueLeaders**
+[DREB](https://stats.nba.com/help/glossary/#dreb) | Defensive rebounds | **leagueleaders/LeagueLeaders**
+EFF | Efficiency | **leagueleaders/LeagueLeaders**
+[FG3A](https://stats.nba.com/help/glossary/#3pa) | Attempted three-point field goals| **leagueleaders/LeagueLeaders**
+[FG3M](https://stats.nba.com/help/glossary/#3pm) | Made three-point field goals | **leagueleaders/LeagueLeaders**
+[FG3_PCT](https://stats.nba.com/help/glossary/#3ppct) | Three-point field goal percentage | **leagueleaders/LeagueLeaders**
+[FGA](https://stats.nba.com/help/glossary/#fga) | Attempted field goals | **leagueleaders/LeagueLeaders**
+[FGM](https://stats.nba.com/help/glossary/#fgm) | Made field goals | **leagueleaders/LeagueLeaders**
+[FG_PCT](https://stats.nba.com/help/glossary/#fgpct) | Field goal percentage | **leagueleaders/LeagueLeaders**
+[FTA](https://stats.nba.com/help/glossary/#fta) | Attempted free throws | **leagueleaders/LeagueLeaders**
+[FTM](https://stats.nba.com/help/glossary/#ftm) | Made free throws | **leagueleaders/LeagueLeaders**
+[FT_PCT](https://stats.nba.com/help/glossary/#ftpct) | Free throw percentage | **leagueleaders/LeagueLeaders**
+[GP](https://stats.nba.com/help/glossary/#gp) | Games played | **leagueleaders/LeagueLeaders**
+[MIN](https://stats.nba.com/help/glossary/#min) | Minutes played | **leagueleaders/LeagueLeaders**
+[OREB](https://stats.nba.com/help/glossary/#oreb) | Offensive rebounds | **leagueleaders/LeagueLeaders**
+PLAYER | Player first and last name | **leagueleaders/LeagueLeaders**
+PLAYER_ID | Unique player identifier | **leagueleaders/LeagueLeaders**
+[PTS](https://stats.nba.com/help/glossary/#pts) | Points scored | **leagueleaders/LeagueLeaders**
+RANK | Rank by `StatCategory` statistic | **leagueleaders/LeagueLeaders**
+[REB](https://stats.nba.com/help/glossary/#reb) | Rebounds | **leagueleaders/LeagueLeaders**
+[STL](https://stats.nba.com/help/glossary/#stl) | Steals | **leagueleaders/LeagueLeaders**
+TEAM | Abbreviated eam name | **leagueleaders/LeagueLeaders**
+[TOV](https://stats.nba.com/help/glossary/#tov) | Turnovers | **leagueleaders/LeagueLeaders**
