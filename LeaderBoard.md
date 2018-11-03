@@ -2,10 +2,10 @@ This section details all endpoints accessible via the `LeaderBoard` class in [le
 
 **Endpoint** | **Description** | **Tables**
 --- | --- | ---
-homepageleaders | Top 5 leaders in a number of statistical categories | 
-homepagev2 | Groups of top 5 leaders in statistical categories related to a given concept | 
-leaderstiles | Top 5 leaders in a number of statistical categories, some included in 'homepageleaders' and some not |
-leagueleaders | Longer list of league leaders in a number of statistical categories |
+homepageleaders | Top 5 leaders in a number of statistical categories | HomePageLeaders, LeagueAverage, LeagueMax
+homepagev2 | Groups of top 5 leaders in statistical categories related to a given concept | HomePageStat1, HomePageStat2, HomePageStat3, HomePageStat4, HomePageStat5, HomePageStat6, HomePageStat7, HomePageStat8
+leaderstiles | Top 5 leaders in a number of statistical categories, some included in 'homepageleaders' and some not | LeadersTiles, AllTimeSeasonHigh, LastSeasonHigh, LowSeasonHigh
+leagueleaders | Longer list of league leaders in a number of statistical categories | LeagueLeaders
 
 ## Parameters
 
@@ -28,7 +28,20 @@ Scope | scope | String indicating the type of players for which data is desired.
 
 ## Features
 
-The following table contains features returned in each table from all endpoints:
+Depending on the values of the parameters above, the features returned in the tables are different. The following table contains features returned in each table from all endpoints:
 
 Column | Definition | Endpoint/Table
 --- | --- | ---
+EFG_PCT | | **homepageleaders/HomePageLeaders**
+FG3_PCT | | **homepageleaders/HomePageLeaders**
+FG_PCT | | **homepageleaders/HomePageLeaders**
+FT_PCT | | **homepageleaders/HomePageLeaders**
+PLAYER | | **homepageleaders/HomePageLeaders**
+PLAYERID | | **homepageleaders/HomePageLeaders**
+PTS | | **homepageleaders/HomePageLeaders**
+PTS_PER48 | | **homepageleaders/HomePageLeaders**
+RANK | | **homepageleaders/HomePageLeaders**
+TEAM_ABBREVIATION | | **homepageleaders/HomePageLeaders**
+TEAM_ID | | **homepageleaders/HomePageLeaders**
+TEAM_NAME | | **homepageleaders/HomePageLeaders**
+TS_PCT | | **homepageleaders/HomePageLeaders**
