@@ -2,11 +2,11 @@ This section details all endpoints accessible via the `League` class in [league.
 
 **Endpoint** | **Description** | **Tables**
 --- | --- | ---
-commonallplayers | Current roster information if the **current_season** flag is '1', historical player information if the **current_season** flag is '0' | 
-commonteamyears | Start and end dates for teams in league history | 
-commonplayoffseries | Playoff series matchup breakdown by game | 
-franchisehistory | Current and defunct franchise histories, including performance and franchise metadata | 
-playoffpicture | Current state of the playoff picture by conference | 
+commonallplayers | Current roster information if the **current_season** flag is '1', historical player information if the **current_season** flag is '0' | CommonAllPlayers
+commonteamyears | Start and end dates for teams in league history | TeamYears
+commonplayoffseries | Playoff series matchup breakdown by game | PlayoffSeries
+franchisehistory | Current and defunct franchise histories, including performance and franchise metadata | FranchiseHistory, DefunctTeams
+playoffpicture | Current state of the playoff picture by conference | EastConfPlayoffPicture, WestConfPlayoffPicture, EastConfStandings, WestConfStandings, EastConfRemainingGames, WestConfRemainingGames
 
 ## Parameters
 
