@@ -31,7 +31,7 @@ The following table contains features returned in each table from all endpoints:
 Column | Definition | Endpoint/Table
 --- | --- | ---
 [AST](https://stats.nba.com/help/glossary/#ast) | Assists | **boxscoreplayertrackv2/PlayerStats**, **boxscoreplayertrackv2/TeamStats**, **boxscoretraditionalv2/PlayerStats**, **boxscoretraditionalv2/TeamStats**, **boxscoretraditionalv2/TeamStarterBenchStats**
-[AST_PCT](https://stats.nba.com/help/glossary/#astpct) | Ratio of player assists to teammate field goals made| **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**
+[AST_PCT](https://stats.nba.com/help/glossary/#astpct) | Ratio of player assists to teammate field goals made | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**
 [AST_RATIO](https://stats.nba.com/help/glossary/#ast_ratio) | Assists per 100 possessions | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**
 [AST_TOV](https://stats.nba.com/help/glossary/#astto) | Ratio of assists to turnovers | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**
 ATTENDANCE | Official game attendance | **boxscoresummaryv2/GameInfo**
@@ -159,7 +159,7 @@ PLAYER_NAME | Player first and last name | **boxscoreadvanced2/PlayerStats**, **
 [PLUS_MINUS](https://stats.nba.com/help/glossary/#+-) | Point differential while on court | **boxscoretraditionalv2/PlayerStats**, **boxscoretraditionalv2/TeamStats**
 PT_AVAILABLE | | **boxscoresummaryv2/AvailableVideo**
 PT_XYZ_AVAILABLE | | **boxscoresummaryv2/AvailableVideo**
-[PTS](https://stats.nba.com/help/glossary/#pts) | Points scored | **boxscoresummaryv2/LineScore**, **boxscoretraditionalv2/PlayerStats**, **boxscoretraditionalv2/TeamStats**, **boxscoretraditionalv2/TeamStarterBenchStats**
+## [PTS](https://stats.nba.com/help/glossary/#pts) | Points scored | **boxscoresummaryv2/LineScore**, **boxscoretraditionalv2/PlayerStats**, **boxscoretraditionalv2/TeamStats**, **boxscoretraditionalv2/TeamStarterBenchStats**
 [PTS_2ND_CHANCE](https://stats.nba.com/help/glossary/#2nd_pts) | Second chance points | **boxscoremiscv2.sqlPlayersMisc**, **boxscoremiscv2.sqlTeamsMisc**, **boxscoresummaryv2/OtherStats**
 [PTS_FB](https://stats.nba.com/help/glossary/#fbps) | Fast break points | **boxscoremiscv2.sqlPlayersMisc**, **boxscoremiscv2.sqlTeamsMisc**, **boxscoresummaryv2/OtherStats**
 [PTS_OFF_TO](https://stats.nba.com/help/glossary/#pts_off_to) | Points off turnovers | **boxscoresummaryv2/OtherStats**
