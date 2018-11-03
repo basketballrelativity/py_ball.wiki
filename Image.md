@@ -1,4 +1,4 @@
-This section details all the images accessible via the `Headshot` and 'Logo' classes in [image.py](https://github.com/basketballrelativity/py_ball/blob/master/py_ball/image.py). Classes available include:
+This section details all the images accessible via the `Headshot` and `Logo` classes in [image.py](https://github.com/basketballrelativity/py_ball/blob/master/py_ball/image.py). Classes available include:
 
 **Class** | **Description** | **Leagues**
 --- | --- | ---
