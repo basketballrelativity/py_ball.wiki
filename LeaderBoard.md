@@ -14,7 +14,7 @@ The `LeaderBoard` endpoints require the corresponding parameters below:
 **API Param** | **Class Param** | **Definition** | **Valid Values** | **Required**
 --- | --- | --- | --- | --- 
 LeagueID | league_id | String of a two-digit number corresponding to the league. '00' is the NBA, '10' is the WNBA, and '01' is the ABA | '00', '01', '10' | All
-StatCategory | stat_category | String corresponding to the **stat_category** desired in the API response | 'Points', 'Rebounds', 'Assists', 'Defense', 'Clutch', 'Playmaking', 'Efficiency', 'Fast Break', 'Scoring Breakdown' | homepageleaders
+StatCategory | stat_category | String corresponding to the **stat_category** desired in the API response | 'Points', 'Rebounds', 'Assists', 'Defense', 'Playmaking', 'Efficiency', 'Fast Break', 'Scoring Breakdown' | homepageleaders
 StatCategory | stat_category_ll | String corresponding to the **stat_category** desired in the API response | 'MIN', 'FGM', 'FGA', 'FG_PCT', 'FG3M', 'FG3A', 'FG3_PCT', 'FTM', 'FTA', 'FT_PCT', 'OREB', 'DREB', 'REB', 'AST', 'STL', 'BLK', 'TOV', 'PTS', 'EFF' | leagueleaders
 StatType | stat_type | String corresponding to the **stat_type** desired in the API response | 'Traditional', 'Advanced', 'Tracking' | homepagev2
 Stat | stat | String corresponding to the **stat** desired in the API response | 'PTS', 'REB', 'AST', 'FG_PCT', 'FT_PCT', 'FG3_PCT', 'STL', 'BLK' | leaderstiles
@@ -28,20 +28,150 @@ Scope | scope | String indicating the type of players for which data is desired.
 
 ## Features
 
-Depending on the values of the parameters above, the features returned in the tables are different. The following table contains features returned in each table from all endpoints:
+Depending on the values of the parameters above, the features returned in the tables are different. The following tables contain features returned in each table from all endpoints:
+
+### homepageleaders
+
+The following features are common to all tables in the **homepageleaders** endpoint.
 
 Column | Definition | Endpoint/Table
 --- | --- | ---
-EFG_PCT | | **homepageleaders/HomePageLeaders**
-FG3_PCT | | **homepageleaders/HomePageLeaders**
-FG_PCT | | **homepageleaders/HomePageLeaders**
-FT_PCT | | **homepageleaders/HomePageLeaders**
-PLAYER | | **homepageleaders/HomePageLeaders**
-PLAYERID | | **homepageleaders/HomePageLeaders**
-PTS | | **homepageleaders/HomePageLeaders**
-PTS_PER48 | | **homepageleaders/HomePageLeaders**
-RANK | | **homepageleaders/HomePageLeaders**
-TEAM_ABBREVIATION | | **homepageleaders/HomePageLeaders**
-TEAM_ID | | **homepageleaders/HomePageLeaders**
-TEAM_NAME | | **homepageleaders/HomePageLeaders**
-TS_PCT | | **homepageleaders/HomePageLeaders**
+PLAYER | Player full name | **homepageleaders/HomePageLeaders**
+PLAYERID | Unique player identifier | **homepageleaders/HomePageLeaders**
+TEAM_ABBREVIATION | Abbreviated team identifier | **homepageleaders/HomePageLeaders**
+TEAM_ID | Unique team identifier | **homepageleaders/HomePageLeaders**
+TEAM_NAME | Team name | **homepageleaders/HomePageLeaders**
+
+The following features are returned for a given `StatCategory` value:
+
+#### StatCategory = 'Points'
+
+Column | Definition | Endpoint/Table
+--- | --- | ---
+[EFG_PCT](https://stats.nba.com/help/glossary/#efgpct) | Weighted field goal percentage with 3-point field goals weighted 1.5 times 2-point field goals | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[FG3_PCT](https://stats.nba.com/help/glossary/#3ppct) | Three-point field goal percentage | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[FG_PCT](https://stats.nba.com/help/glossary/#fgpct) | Field goal percentage | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[FT_PCT](https://stats.nba.com/help/glossary/#ftpct) | Free throw percentage | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[PTS](https://stats.nba.com/help/glossary/#pts) | Points scored | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+PTS_PER48 | Points per 48 minutes | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[TS_PCT](https://stats.nba.com/help/glossary/#tspct) | Shooting percentage accounting for free throws and three-point field goals | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+
+#### StatCategory = 'Rebounds'
+
+Column | Definition | Endpoint/Table
+--- | --- | ---
+[DREB](https://stats.nba.com/help/glossary/#dreb) | Defensive rebounds | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[DREB_PCT](https://stats.nba.com/help/glossary/#drebpct) | Ratio of defensive rebounds to available defensive rebounds | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[OREB](https://stats.nba.com/help/glossary/#oreb) | Offensive rebounds | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[OREB_PCT](https://stats.nba.com/help/glossary/#orebpct) | Ratio of offensive rebounds to available offensive rebounds | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[REB](https://stats.nba.com/help/glossary/#reb) | Rebounds | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[REB_PCT](https://stats.nba.com/help/glossary/#rebpct) | Ratio of rebounds to available rebounds | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+REB_PER48 | Rebounds per 48 minutes | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+
+#### StatCategory = 'Assists'
+
+Column | Definition | Endpoint/Table
+--- | --- | ---
+[AST](https://stats.nba.com/help/glossary/#ast) | Assists | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[AST_PCT](https://stats.nba.com/help/glossary/#astpct) | Ratio of player assists to teammate field goals made | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+AST_PER48 | Assists per 48 minutes | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[AST_RATIO](https://stats.nba.com/help/glossary/#ast_ratio) | Assists per 100 possessions | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[AST_TO](https://stats.nba.com/help/glossary/#astto) | Ratio of assists to turnovers | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[PCT_AST_FGM](https://stats.nba.com/help/glossary/#fgm_pctast) | % of field goals made that are assisted | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+
+#### StatCategory = 'Defense'
+
+Column | Definition | Endpoint/Table
+--- | --- | ---
+[BLK](https://stats.nba.com/help/glossary/#blk) | Blocks | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+BLK_PER48 | Blocks per 48 minutes | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[DEF_RATING](https://stats.nba.com/help/glossary/#defrtg) | Points allowed per 100 possessions | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[DREB](https://stats.nba.com/help/glossary/#dreb) | Defensive rebounds | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+DREB_PER48 | Defensive rebounds per 48 minutes | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[STL](https://stats.nba.com/help/glossary/#stl) | Steals | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+STL_PER48 | Steals per 48 minutes | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+
+#### StatCategory = 'Playmaking'
+
+Column | Definition | Endpoint/Table
+--- | --- | ---
+[AST](https://stats.nba.com/help/glossary/#ast) | Assists | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[PCT_AST_2PM](https://stats.nba.com/help/glossary/#2fgm_pctast) | % of two-point field goals made that are assisted | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[PCT_AST_3PM](https://stats.nba.com/help/glossary/#3fgm_pctast) | % of three-point field goals made that are assisted | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[PCT_AST_FGM](https://stats.nba.com/help/glossary/#fgm_pctast) | % of field goals made that are assisted | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[PCT_UAST_2PM](https://stats.nba.com/help/glossary/#2fgm_pctuast) | % of two-point field goals made that are unassisted | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[PCT_UAST_3PM](https://stats.nba.com/help/glossary/#3fgm_pctuast) | % of three-point field goals made that are unassisted | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[PCT_UAST_FGM](https://stats.nba.com/help/glossary/#fgm_pctuast) | % of field goals made that are unassisted | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[USG_PCT](https://stats.nba.com/help/glossary/#usgpct) | Ratio of plays used to possessions | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+
+#### StatCategory = 'Efficiency'
+
+Column | Definition | Endpoint/Table
+--- | --- | ---
+[EFG_PCT](https://stats.nba.com/help/glossary/#efgpct) | Weighted field goal percentage with 3-point field goals weighted 1.5 times 2-point field goals | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[OFF_RATING](https://stats.nba.com/help/glossary/#offrtg) | Points scored per 100 possessions | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[PIE](https://stats.nba.com/help/glossary/#pie) | Player Impact Estimate | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[PTS_POSSESSION](https://stats.nba.com/help/glossary/#ppp) | Points per possession | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[TOV](https://stats.nba.com/help/glossary/#tov) | Turnovers | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[TS_PCT](https://stats.nba.com/help/glossary/#tspct) | Shooting percentage accounting for free throws and three-point field goals | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+
+#### StatCategory = 'Fast Break'
+
+Column | Definition | Endpoint/Table
+--- | --- | ---
+[PTS_FB](https://stats.nba.com/help/glossary/#fbps) | Fast break points | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+
+#### StatCategory = 'Scoring Breakdown'
+
+Column | Definition | Endpoint/Table
+--- | --- | ---
+[PCT_PTS_2PT](https://stats.nba.com/help/glossary/#pctpts_2pt) | % of points that are from two-point field goals | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[PCT_PTS_2PT_MR](https://stats.nba.com/help/glossary/#pctpts_2pt_mr) | % of points that are from mid-range field goals | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[PCT_PTS_3PT](https://stats.nba.com/help/glossary/#pctpts_3pt) | % of points that are from three-point field goals | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[PCT_PTS_FT](https://stats.nba.com/help/glossary/#pctpts_ft) | % of points that are from free throws | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[PTS_100POSSESSION](https://stats.nba.com/help/glossary/#player_points_per_100_events) | Points per 100 possessions | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[PTS_FB](https://stats.nba.com/help/glossary/#fbps) | Fast break points | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+[PTS_PAINT](https://stats.nba.com/help/glossary/#pitp) | Points in the paint | **homepageleaders/HomePageLeaders**, **homepageleaders/LeagueAverage**, **homepageleaders/LeagueMax**
+
+### homepagev2
+
+The following features are common to all tables in the **homepagev2** endpoint.
+
+Column | Definition | Endpoint/Table
+--- | --- | ---
+JERSEY_NUM | | **homepagev2/HomePageStat1**, **homepagev2/HomePageStat2**, **homepagev2/HomePageStat3**, **homepagev2/HomePageStat4**, **homepagev2/HomePageStat5**, **homepagev2/HomePageStat6**, **homepagev2/HomePageStat7**, **homepagev2/HomePageStat8**
+PLAYER | | **homepagev2/HomePageStat1**, **homepagev2/HomePageStat2**, **homepagev2/HomePageStat3**, **homepagev2/HomePageStat4**, **homepagev2/HomePageStat5**, **homepagev2/HomePageStat6**, **homepagev2/HomePageStat7**, **homepagev2/HomePageStat8**
+PLAYER_ID | | **homepagev2/HomePageStat1**, **homepagev2/HomePageStat2**, **homepagev2/HomePageStat3**, **homepagev2/HomePageStat4**, **homepagev2/HomePageStat5**, **homepagev2/HomePageStat6**, **homepagev2/HomePageStat7**, **homepagev2/HomePageStat8**
+PLAYER_POSITION | | **homepagev2/HomePageStat1**, **homepagev2/HomePageStat2**, **homepagev2/HomePageStat3**, **homepagev2/HomePageStat4**, **homepagev2/HomePageStat5**, **homepagev2/HomePageStat6**, **homepagev2/HomePageStat7**, **homepagev2/HomePageStat8**
+RANK | | **homepagev2/HomePageStat1**, **homepagev2/HomePageStat2**, **homepagev2/HomePageStat3**, **homepagev2/HomePageStat4**, **homepagev2/HomePageStat5**, **homepagev2/HomePageStat6**, **homepagev2/HomePageStat7**, **homepagev2/HomePageStat8**
+TEAM_ABBREVIATION | | **homepagev2/HomePageStat1**, **homepagev2/HomePageStat2**, **homepagev2/HomePageStat3**, **homepagev2/HomePageStat4**, **homepagev2/HomePageStat5**, **homepagev2/HomePageStat6**, **homepagev2/HomePageStat7**, **homepagev2/HomePageStat8**
+TEAM_ID | | **homepagev2/HomePageStat1**, **homepagev2/HomePageStat2**, **homepagev2/HomePageStat3**, **homepagev2/HomePageStat4**, **homepagev2/HomePageStat5**, **homepagev2/HomePageStat6**, **homepagev2/HomePageStat7**, **homepagev2/HomePageStat8**
+TEAM_NAME | | **homepagev2/HomePageStat1**, **homepagev2/HomePageStat2**, **homepagev2/HomePageStat3**, **homepagev2/HomePageStat4**, **homepagev2/HomePageStat5**, **homepagev2/HomePageStat6**, **homepagev2/HomePageStat7**, **homepagev2/HomePageStat8**
+
+The following features are returned for a given `StatType` value:
+
+#### StatType = 'Traditional'
+
+Column | Definition | Endpoint/Table
+--- | --- | ---
+[AST](https://stats.nba.com/help/glossary/#ast) | Assists | **homepagev2/HomePageStat3**
+[BLK](https://stats.nba.com/help/glossary/#blk) | Blocks | **homepagev2/HomePageStat8**
+[FG_PCT](https://stats.nba.com/help/glossary/#fgpct) | Field goal percentage | **homepagev2/HomePageStat5**
+[FG3_PCT](https://stats.nba.com/help/glossary/#3ppct) | Three-point field goal percentage | **homepagev2/HomePageStat7**
+[FT_PCT](https://stats.nba.com/help/glossary/#ftpct) | Free throw percentage | **homepagev2/HomePageStat6**
+[PTS](https://stats.nba.com/help/glossary/#pts) | Points scored | **homepagev2/HomePageStat1**
+[REB](https://stats.nba.com/help/glossary/#reb) | Rebounds | **homepagev2/HomePageStat2**
+[STL](https://stats.nba.com/help/glossary/#stl) | Steals | **homepagev2/HomePageStat4**
+
+#### StatType = 'Advanced'
+
+Column | Definition | Endpoint/Table
+--- | --- | ---
+[AST_PCT](https://stats.nba.com/help/glossary/#astpct) | Ratio of player assists to teammate field goals made | **homepagev2/HomePageStat6**
+[DEF_RATING](https://stats.nba.com/help/glossary/#defrtg) | Points allowed per 100 possessions | **homepagev2/HomePageStat2**
+[EFG_PCT](https://stats.nba.com/help/glossary/#efgpct) | Weighted field goal percentage with 3-point field goals weighted 1.5 times 2-point field goals | **homepagev2/HomePageStat8**
+[NET_RATING](https://stats.nba.com/help/glossary/#netrtg) | Point differential per 100 possessions | **homepagev2/HomePageStat3**
+[OFF_RATING](https://stats.nba.com/help/glossary/#offrtg) | Points scored per 100 possessions | **homepagev2/HomePageStat1**
+[PIE](https://stats.nba.com/help/glossary/#pie) | Player Impact Estimate | **homepagev2/HomePageStat4**
+[REB_PCT](https://stats.nba.com/help/glossary/#rebpct) | Ratio of rebounds to available rebounds | **homepagev2/HomePageStat5**
+[TS_PCT](https://stats.nba.com/help/glossary/#tspct) | Shooting percentage accounting for free throws and three-point field goals | **homepagev2/HomePageStat7**
