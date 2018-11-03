@@ -20,3 +20,30 @@ SeasonID | season_id | String of a year season in a YYYY format. For example, '2
 IsOnlyCurrentSeason | current_season | Boolean value ('1' or '0') indicating whether only the current season should be returned ('1'). A value of '0' returns all players in league history | '0', '1' | 'commonallplayers'
 
 ## Features
+
+The following table contains features returned in each table from all endpoints:
+
+Column | Definition | Endpoint/Table
+--- | --- | ---
+ABBREVIATION | Abbreviated team name | **commonteamyears/TeamYears**
+DISPLAY_FIRST_LAST | Player full name | **commonallplayers/CommonAllPlayers**
+DISPLAY_LAST_COMMA_FIRST | Player last, first name | **commonallplayers/CommonAllPlayers**
+FROM_YEAR | First year on team | **commonallplayers/CommonAllPlayers**
+GAME_ID | Unique game identifier | **commonplayoffseries/PlayoffSeries**
+GAME_NUM | Series game number | **commonplayoffseries/PlayoffSeries**
+GAMES_PLAYED_FLAG | Boolean ('Y' or 'N') indicating if games were played | **commonallplayers/CommonAllPlayers**
+HOME_TEAM_ID | Unique identifier of the home team | **commonplayoffseries/PlayoffSeries**
+LEAGUE_ID | String of a two-digit number corresponding to the league | **commonteamyears/TeamYears**
+MAX_YEAR | Team end year | **commonteamyears/TeamYears**
+MIN_YEAR | Team origin year | **commonteamyears/TeamYears**
+PERSON_ID | Unique person identifier | **commonallplayers/CommonAllPlayers**
+PLAYERCODE | Alternative unique player identifier | **commonallplayers/CommonAllPlayers**
+ROSTERSTATUS | Roster status | **commonallplayers/CommonAllPlayers**
+SERIES_ID | Unique series identifier | **commonplayoffseries/PlayoffSeries**
+TEAM_ABBREVIATION | Abbreviated team name | **commonallplayers/CommonAllPlayers**
+TEAM_CITY | Team city | **commonallplayers/CommonAllPlayers**
+TEAM_CODE | Alternative unique team identifier | **commonallplayers/CommonAllPlayers**
+TEAM_ID | Unique team identifier | **commonallplayers/CommonAllPlayers**, **commonteamyears/TeamYears**
+TEAM_NAME | Team name | **commonallplayers/CommonAllPlayers**
+TO_YEAR | Last year on team | **commonallplayers/CommonAllPlayers**
+VISITOR_TEAM_ID | Unique identifier of the away team | **commonplayoffseries/PlayoffSeries**
