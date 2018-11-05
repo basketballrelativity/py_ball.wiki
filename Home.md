@@ -6,3 +6,5 @@ Welcome to the py_ball wiki! This wiki contains all of the documentation for map
 - [Draft](https://github.com/basketballrelativity/py_ball/wiki/Draft)
 - [Image](https://github.com/basketballrelativity/py_ball/wiki/Image)
 - [LeaderBoard](https://github.com/basketballrelativity/py_ball/wiki/LeaderBoard)
+- [League](https://github.com/basketballrelativity/py_ball/wiki/League)
+- [LeagueDash](https://github.com/basketballrelativity/py_ball/wiki/LeagueDash)
