@@ -26,24 +26,35 @@ The following table contains features returned in each table from all endpoints:
 Column | Definition | Endpoint/Table
 --- | --- | ---
 ABBREVIATION | Abbreviated team name | **commonteamyears/TeamYears**
+CONF_TITLES | Number of conference titles | **franchisehistory/FranchiseHistory**, **franchisehistory/DefunctTeams**
 DISPLAY_FIRST_LAST | Player full name | **commonallplayers/CommonAllPlayers**
 DISPLAY_LAST_COMMA_FIRST | Player last, first name | **commonallplayers/CommonAllPlayers**
+DIV_TITLES | Number of division titles | **franchisehistory/FranchiseHistory**, **franchisehistory/DefunctTeams**
+END_YEAR | Final year of franchise | **franchisehistory/FranchiseHistory**, **franchisehistory/DefunctTeams**
 FROM_YEAR | First year on team | **commonallplayers/CommonAllPlayers**
+[GAMES](https://stats.nba.com/help/glossary/#g) | Number of games played | **franchisehistory/FranchiseHistory**, **franchisehistory/DefunctTeams**
 GAME_ID | Unique game identifier | **commonplayoffseries/PlayoffSeries**
 GAME_NUM | Series game number | **commonplayoffseries/PlayoffSeries**
 GAMES_PLAYED_FLAG | Boolean ('Y' or 'N') indicating if games were played | **commonallplayers/CommonAllPlayers**
 HOME_TEAM_ID | Unique identifier of the home team | **commonplayoffseries/PlayoffSeries**
-LEAGUE_ID | String of a two-digit number corresponding to the league | **commonteamyears/TeamYears**
+LEAGUE_ID | String of a two-digit number corresponding to the league | **commonteamyears/TeamYears**, **franchisehistory/FranchiseHistory**, **franchisehistory/DefunctTeams**
+LEAGUE_TITLES | Number of league titles | **franchisehistory/FranchiseHistory**, **franchisehistory/DefunctTeams**
+[LOSSES](https://stats.nba.com/help/glossary/#l) | Losses | **franchisehistory/FranchiseHistory**, **franchisehistory/DefunctTeams**
 MAX_YEAR | Team end year | **commonteamyears/TeamYears**
 MIN_YEAR | Team origin year | **commonteamyears/TeamYears**
 PERSON_ID | Unique person identifier | **commonallplayers/CommonAllPlayers**
 PLAYERCODE | Alternative unique player identifier | **commonallplayers/CommonAllPlayers**
+PO_APPEARANCES | Number of playoff appearances | **franchisehistory/FranchiseHistory**, **franchisehistory/DefunctTeams**
 ROSTERSTATUS | Roster status | **commonallplayers/CommonAllPlayers**
 SERIES_ID | Unique series identifier | **commonplayoffseries/PlayoffSeries**
+START_YEAR | First year of franchise | **franchisehistory/FranchiseHistory**, **franchisehistory/DefunctTeams**
 TEAM_ABBREVIATION | Abbreviated team name | **commonallplayers/CommonAllPlayers**
-TEAM_CITY | Team city | **commonallplayers/CommonAllPlayers**
+TEAM_CITY | Team city | **commonallplayers/CommonAllPlayers**, **franchisehistory/FranchiseHistory**, **franchisehistory/DefunctTeams**
 TEAM_CODE | Alternative unique team identifier | **commonallplayers/CommonAllPlayers**
-TEAM_ID | Unique team identifier | **commonallplayers/CommonAllPlayers**, **commonteamyears/TeamYears**
-TEAM_NAME | Team name | **commonallplayers/CommonAllPlayers**
+TEAM_ID | Unique team identifier | **commonallplayers/CommonAllPlayers**, **commonteamyears/TeamYears**, **franchisehistory/FranchiseHistory**, **franchisehistory/DefunctTeams**
+TEAM_NAME | Team name | **commonallplayers/CommonAllPlayers**, **franchisehistory/FranchiseHistory**, **franchisehistory/DefunctTeams**
 TO_YEAR | Last year on team | **commonallplayers/CommonAllPlayers**
 VISITOR_TEAM_ID | Unique identifier of the away team | **commonplayoffseries/PlayoffSeries**
+[WINS](https://stats.nba.com/help/glossary/#w) | Wins | **franchisehistory/FranchiseHistory**, **franchisehistory/DefunctTeams**
+[WIN_PCT](https://stats.nba.com/help/glossary/#winpct) | Winning percentage | **franchisehistory/FranchiseHistory**, **franchisehistory/DefunctTeams**
+YEARS | Age in years of franchise | **franchisehistory/FranchiseHistory**, **franchisehistory/DefunctTeams**
