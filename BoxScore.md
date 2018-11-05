@@ -159,7 +159,7 @@ PLAYER_NAME | Player first and last name | **boxscoreadvanced2/PlayerStats**, **
 [PLUS_MINUS](https://stats.nba.com/help/glossary/#+-) | Point differential while on court | **boxscoretraditionalv2/PlayerStats**, **boxscoretraditionalv2/TeamStats**
 PT_AVAILABLE | | **boxscoresummaryv2/AvailableVideo**
 PT_XYZ_AVAILABLE | | **boxscoresummaryv2/AvailableVideo**
-## [PTS](https://stats.nba.com/help/glossary/#pts) | Points scored | **boxscoresummaryv2/LineScore**, **boxscoretraditionalv2/PlayerStats**, **boxscoretraditionalv2/TeamStats**, **boxscoretraditionalv2/TeamStarterBenchStats**
+[PTS](https://stats.nba.com/help/glossary/#pts) | Points scored | **boxscoresummaryv2/LineScore**, **boxscoretraditionalv2/PlayerStats**, **boxscoretraditionalv2/TeamStats**, **boxscoretraditionalv2/TeamStarterBenchStats**
 [PTS_2ND_CHANCE](https://stats.nba.com/help/glossary/#2nd_pts) | Second chance points | **boxscoremiscv2.sqlPlayersMisc**, **boxscoremiscv2.sqlTeamsMisc**, **boxscoresummaryv2/OtherStats**
 [PTS_FB](https://stats.nba.com/help/glossary/#fbps) | Fast break points | **boxscoremiscv2.sqlPlayersMisc**, **boxscoremiscv2.sqlTeamsMisc**, **boxscoresummaryv2/OtherStats**
 [PTS_OFF_TO](https://stats.nba.com/help/glossary/#pts_off_to) | Points off turnovers | **boxscoresummaryv2/OtherStats**
