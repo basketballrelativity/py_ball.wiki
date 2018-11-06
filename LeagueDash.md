@@ -56,60 +56,116 @@ The following table contains features returned in each table from all endpoints:
 
 Column | Definition | Endpoint/Table
 --- | --- | ---
-[AST](https://stats.nba.com/help/glossary/#ast) | Assists | **leaguedashlineups/Lineups**
-AST_RANK | Rank by assists | **leaguedashlineups/Lineups**
-[BLK](https://stats.nba.com/help/glossary/#blk) | Blocks | **leaguedashlineups/Lineups**
-[BLKA](https://stats.nba.com/help/glossary/#blka) | Blocks against | **leaguedashlineups/Lineups**
-BLKA_RANK | Rank by blocks against | **leaguedashlineups/Lineups**
-BLK_RANK | Rank by blocks | **leaguedashlineups/Lineups**
-[DREB](https://stats.nba.com/help/glossary/#dreb) | Defensive rebounds | **leaguedashlineups/Lineups**
-DREB_RANK | Rank by defensive rebounds | **leaguedashlineups/Lineups**
-[FG3A](https://stats.nba.com/help/glossary/#3pa) | Attempted three-point field goals | **leaguedashlineups/Lineups**
-FG3A_RANK | Rank by three-point field goal attempts | **leaguedashlineups/Lineups**
-[FG3M](https://stats.nba.com/help/glossary/#3pm) | Made three-point field goals | **leaguedashlineups/Lineups**
-FG3M_RANK | Rank by made three-point field goals | **leaguedashlineups/Lineups**
-[FG3_PCT](https://stats.nba.com/help/glossary/#3ppct) | Three-point field goal percentage | **leaguedashlineups/Lineups**
-FG3_PCT_RANK | Rank by three-point field goal percentage | **leaguedashlineups/Lineups**
-[FGA](https://stats.nba.com/help/glossary/#fga) | Attempted field goals | **leaguedashlineups/Lineups**
-FGA_RANK | Rank by attempted field goals | **leaguedashlineups/Lineups**
-[FGM](https://stats.nba.com/help/glossary/#fgm) | Made field goals | **leaguedashlineups/Lineups**
-FGM_RANK | Rank by field goals made | **leaguedashlineups/Lineups**
-[FG_PCT](https://stats.nba.com/help/glossary/#fgpct) | Field goal percentage | **leaguedashlineups/Lineups**
-FG_PCT_RANK | Rank by field goal percentage | **leaguedashlineups/Lineups**
-[FTA](https://stats.nba.com/help/glossary/#fta) | Attempted free throws | **leaguedashlineups/Lineups**
-FTA_RANK | Rank by attempted free throws | **leaguedashlineups/Lineups**
-[FTM](https://stats.nba.com/help/glossary/#ftm) | Made free throws | **leaguedashlineups/Lineups**
-FTM_RANK | Rank by made free throws | **leaguedashlineups/Lineups**
-[FT_PCT](https://stats.nba.com/help/glossary/#ftpct) | Free throw percentage | **leaguedashlineups/Lineups**
-FT_PCT_RANK | Rank by free throw percentage | **leaguedashlineups/Lineups**
-[GP](https://stats.nba.com/help/glossary/#gp) | Games played | **leaguedashlineups/Lineups**
-GP_RANK | Rank by games played | https://stats.nba.com/help/glossary/#gp
+AGE | Player age | **leaguedashplayerbiostats/LeagueDashPlayerBioStats**, **leaguedashplayerclutch/LeagueDashPlayerClutch**, **leaguedashplayershotlocations/ShotLocations**, **leaguedashplayerptshot/LeagueDashPTShots**
+[AST](https://stats.nba.com/help/glossary/#ast) | Assists | **leaguedashlineups/Lineups**, **leaguedashplayerbiostats/LeagueDashPlayerBioStats**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+[AST_PCT](https://stats.nba.com/help/glossary/#astpct) | Ratio of player assists to teammate field goals made | **boxscoreadvanced2/PlayerStats**, **boxscoreadvanced2/TeamStats**, **leaguedashplayerbiostats/LeagueDashPlayerBioStats**
+AST_RANK | Rank by assists | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+[BLK](https://stats.nba.com/help/glossary/#blk) | Blocks | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+[BLKA](https://stats.nba.com/help/glossary/#blka) | Blocks against | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+BLKA_RANK | Rank by blocks against | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+BLK_RANK | Rank by blocks | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+COLLEGE | College attended | **leaguedashplayerbiostats/LeagueDashPlayerBioStats**
+COUNTRY | Home country | **leaguedashplayerbiostats/LeagueDashPlayerBioStats**
+CFID | | **leaguedashplayerclutch/LeagueDashPlayerClutch**
+CFPARAMS | Comma-separated Player ID, Team ID | **leaguedashplayerclutch/LeagueDashPlayerClutch**
+[DD2](https://stats.nba.com/help/glossary/#dd2) | Double doubles | **leaguedashplayerclutch/LeagueDashPlayerClutch**
+DD2_RANK | Rank by double doubles | **leaguedashplayerclutch/LeagueDashPlayerClutch**
+DRAFT_NUMBER | Overall draft number | **leaguedashplayerbiostats/LeagueDashPlayerBioStats**
+DRAFT_ROUND | Draft round | **leaguedashplayerbiostats/LeagueDashPlayerBioStats**
+DRAFT_YEAR | Draft year | **leaguedashplayerbiostats/LeagueDashPlayerBioStats**
+[DREB](https://stats.nba.com/help/glossary/#dreb) | Defensive rebounds | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+[DREB_PCT](https://stats.nba.com/help/glossary/#drebpct) | Ratio of defensive rebounds to available defensive rebounds | **leaguedashplayerbiostats/LeagueDashPlayerBioStats**
+DREB_RANK | Rank by defensive rebounds | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+[EFG_PCT](https://stats.nba.com/help/glossary/#efgpct) | Weighted field goal percentage with 3-point field goals weighted 1.5 times 2-point field goals | **leaguedashplayerptshot/LeagueDashPTShots**
+[FG2A](https://stats.nba.com/help/glossary/#2fga_) | Two-point field goal attempts |  **leaguedashplayerptshot/LeagueDashPTShots**
+[FG2A_FREQUENCY](https://stats.nba.com/help/glossary/#2fg_freq_) | Ratio of two-point field goal attempts to field goal attempts | **leaguedashplayerptshot/LeagueDashPTShots**
+[FG2M](https://stats.nba.com/help/glossary/#2fgm) | Two-point field goals |  **leaguedashplayerptshot/LeagueDashPTShots**
+[FG2_PCT](https://stats.nba.com/help/glossary/#2fgpct) | Two-point field goal percentage | **leaguedashplayerptshot/LeagueDashPTShots**
+[FG3A](https://stats.nba.com/help/glossary/#3pa) | Attempted three-point field goals | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**, **leaguedashplayerptshot/LeagueDashPTShots**
+[FG3A_FREQUENCY](https://stats.nba.com/help/glossary/#3fg_freq) | Ratio of three-point field goal attempts to field goal attempts | **leaguedashplayerptshot/LeagueDashPTShots**
+FG3A_RANK | Rank by three-point field goal attempts | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+[FG3M](https://stats.nba.com/help/glossary/#3pm) | Made three-point field goals | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**, **leaguedashplayerptshot/LeagueDashPTShots**
+FG3M_RANK | Rank by made three-point field goals | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+[FG3_PCT](https://stats.nba.com/help/glossary/#3ppct) | Three-point field goal percentage | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**, **leaguedashplayerptshot/LeagueDashPTShots**
+FG3_PCT_RANK | Rank by three-point field goal percentage | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+[FGA](https://stats.nba.com/help/glossary/#fga) | Attempted field goals | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**, **leaguedashplayerptshot/LeagueDashPTShots**
+FGA_Above_the_Break_3 | Above the break three-point field goal attempts | **leaguedashplayershotlocations/ShotLocations**
+FGA_Backcourt | Backcourt field goal attempts | **leaguedashplayershotlocations/ShotLocations**
+FGA_FREQUENCY | Frequency of field goal attempts | **leaguedashplayerptshot/LeagueDashPTShots**
+FGA_In_The_Paint_(Non-RA) | Paint field goal attempts outside the restricted area | **leaguedashplayershotlocations/ShotLocations**
+FGA_Left_Corner_3 | Left corner three-point field goal attempts | **leaguedashplayershotlocations/ShotLocations**
+FGA_Mid-Range | Mid-range field goal attempts | **leaguedashplayershotlocations/ShotLocations**
+FGA_Restricted_Area | Restricted area field goal attempts | **leaguedashplayershotlocations/ShotLocations**
+FGA_Right_Corner_3 | Right corner three-point field goal attempts | **leaguedashplayershotlocations/ShotLocations**
+FGM_Above_the_Break_3 | Above the break three-point field goals | **leaguedashplayershotlocations/ShotLocations**
+FGM_Backcourt | Backcourt field goals | **leaguedashplayershotlocations/ShotLocations**
+FGM_In_The_Paint_(Non-RA) | Paint field goals outside the restricted area | **leaguedashplayershotlocations/ShotLocations**
+FGM_Left_Corner_3 | Left corner three-point field goals | **leaguedashplayershotlocations/ShotLocations**
+FGM_Mid-Range | Mid-range field goals | **leaguedashplayershotlocations/ShotLocations**
+FGM_Restricted_Area | Restricted area field goals | **leaguedashplayershotlocations/ShotLocations**
+FGM_Right_Corner_3 | Right corner three-point field goals | **leaguedashplayershotlocations/ShotLocations**
+FG_PCT_Above_the_Break_3 | Above the break three-point field goal percentage | **leaguedashplayershotlocations/ShotLocations**
+FG_PCT_Backcourt | Backcourt field goal percentage | **leaguedashplayershotlocations/ShotLocations**
+FG_PCT_In_The_Paint_(Non-RA) | Paint field goal percentage outside the restricted area | **leaguedashplayershotlocations/ShotLocations**
+FG_PCT_Left_Corner_3 | Left corner three-point field goal percentage | **leaguedashplayershotlocations/ShotLocations**
+FG_PCT_Mid-Range | Mid-range field goal percentage | **leaguedashplayershotlocations/ShotLocations**
+FG_PCT_Restricted_Area | Restricted area field goal percentage | **leaguedashplayershotlocations/ShotLocations**
+FG_PCT_Right_Corner_3 | Right corner three-point field goal percentage | **leaguedashplayershotlocations/ShotLocations**
+FGA_RANK | Rank by attempted field goals | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+[FGM](https://stats.nba.com/help/glossary/#fgm) | Made field goals | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**, **leaguedashplayerptshot/LeagueDashPTShots**
+FGM_RANK | Rank by field goals made | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+[FG_PCT](https://stats.nba.com/help/glossary/#fgpct) | Field goal percentage | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**, **leaguedashplayerptshot/LeagueDashPTShots**
+FG_PCT_RANK | Rank by field goal percentage | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+[FTA](https://stats.nba.com/help/glossary/#fta) | Attempted free throws | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+FTA_RANK | Rank by attempted free throws | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+[FTM](https://stats.nba.com/help/glossary/#ftm) | Made free throws | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+FTM_RANK | Rank by made free throws | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+[FT_PCT](https://stats.nba.com/help/glossary/#ftpct) | Free throw percentage | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+FT_PCT_RANK | Rank by free throw percentage | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+[G](https://stats.nba.com/help/glossary/#g) | Games | **leaguedashplayerptshot/LeagueDashPTShots**
+[GP](https://stats.nba.com/help/glossary/#gp) | Games played | **leaguedashlineups/Lineups**, **leaguedashplayerbiostats/LeagueDashPlayerBioStats**, **leaguedashplayerclutch/LeagueDashPlayerClutch**, **leaguedashplayerptshot/LeagueDashPTShots**
+GP_RANK | Rank by games played | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
 GROUP_ID | Dash-separated list of players in group | **leaguedashlineups/Lineups**
 GROUP_NAME | Dash-separated list of player names in group | **leaguedashlineups/Lineups**
-GROUP_SET | Type of group | **leaguedashlineups/Lineups**
-L(https://stats.nba.com/help/glossary/#l) | Losses | **leaguedashlineups/Lineups**
-L_RANK | Rank by losses | **leaguedashlineups/Lineups**
-[MIN](https://stats.nba.com/help/glossary/#min) | Minutes played | **leaguedashlineups/Lineups**
-MIN_RANK | Rank by minutes played | **leaguedashlineups/Lineups**
-[OREB](https://stats.nba.com/help/glossary/#oreb) | Offensive rebounds | **leaguedashlineups/Lineups**
-OREB_PCT | Rank by offensive rebounds | **leaguedashlineups/Lineups**
-[PF](https://stats.nba.com/help/glossary/#pf) | Personal fouls | **leaguedashlineups/Lineups**
-[PFD](https://stats.nba.com/help/glossary/#pfd) | Personal fouls drawn | **leaguedashlineups/Lineups**
-PFD_RANK | Rank by personal fouls drawn | **leaguedashlineups/Lineups**
-PF_RANK | Rank by personal fouls | **leaguedashlineups/Lineups**
-[PLUS_MINUS](https://stats.nba.com/help/glossary/#+-) | Point differential while on court | **leaguedashlineups/Lineups**
-PLUS_MINUS_RANK | Rank by plus minus | **leaguedashlineups/Lineups**
-[PTS](https://stats.nba.com/help/glossary/#pts) | Points scored | **leaguedashlineups/Lineups**
-PTS_RANK | Rank by points scored | **leaguedashlineups/Lineups**
-[REB](https://stats.nba.com/help/glossary/#reb) | Rebounds | **leaguedashlineups/Lineups**
-REB_PCT | Rank by rebounds | **leaguedashlineups/Lineups**
-[STL](https://stats.nba.com/help/glossary/#stl) | Steals | **leaguedashlineups/Lineups**
-STL_RANK | Rank by steals | **leaguedashlineups/Lineups**
-TEAM_ABBREVIATION | Abbreviated team identifier | **leaguedashlineups/Lineups**
-TEAM_ID | Unique team identifier | **leaguedashlineups/Lineups**
-[TOV](https://stats.nba.com/help/glossary/#tov) | Turnovers | **leaguedashlineups/Lineups**
-TOV_RANK | Rank by turnovers | **leaguedashlineups/Lineups**
-[W](https://stats.nba.com/help/glossary/#w) | Wins | **leaguedashlineups/Lineups**
-[W_PCT](https://stats.nba.com/help/glossary/#winpct) | Winning percentage | **leaguedashlineups/Lineups**
-W_PCT_RANK | Rank by winning percentage | **leaguedashlineups/Lineups**
-W_RANK | Rank by wins | **leaguedashlineups/Lineups**
+GROUP_SET | Type of group | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+L(https://stats.nba.com/help/glossary/#l) | Losses | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+L_RANK | Rank by losses | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+[MIN](https://stats.nba.com/help/glossary/#min) | Minutes played | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+MIN_RANK | Rank by minutes played | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+[NBA_FANTASY_POINTS](https://stats.nba.com/help/glossary/#fp) | Fantasy points | **leaguedashplayerclutch/LeagueDashPlayerClutch**
+NBA_FANTASY_PTS_RANK | Rank by fantasy points | **leaguedashplayerclutch/LeagueDashPlayerClutch**
+[NET_RATING](https://stats.nba.com/help/glossary/#netrtg) | Point differential per 100 possessions | **leaguedashplayerbiostats/LeagueDashPlayerBioStats**
+[OREB](https://stats.nba.com/help/glossary/#oreb) | Offensive rebounds | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+[OREB_PCT](https://stats.nba.com/help/glossary/#orebpct) | Ratio of offensive rebounds to available offensive rebounds | **leaguedashplayerbiostats/LeagueDashPlayerBioStats**
+OREB_RANK | Rank by offensive rebounds | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+[PF](https://stats.nba.com/help/glossary/#pf) | Personal fouls | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+[PFD](https://stats.nba.com/help/glossary/#pfd) | Personal fouls drawn | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+PFD_RANK | Rank by personal fouls drawn | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+PF_RANK | Rank by personal fouls | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+PLAYER_HEIGHT | Player height in FT' IN'' format | **leaguedashplayerbiostats/LeagueDashPlayerBioStats**
+PLAYER_HEIGHT_INCHES | Player height in inches | **leaguedashplayerbiostats/LeagueDashPlayerBioStats**
+PLAYER_ID | Unique player identifier | **leaguedashplayerbiostats/LeagueDashPlayerBioStats**, **leaguedashplayerclutch/LeagueDashPlayerClutch**, **leaguedashplayershotlocations/ShotLocations**, **leaguedashplayerptshot/LeagueDashPTShots**
+PLAYER_LAST_TEAM_ABBREVIATION | Last team abbreviated name | **leaguedashplayerptshot/LeagueDashPTShots**
+PLAYER_LAST_TEAM_ID | Last team unique identifier | **leaguedashplayerptshot/LeagueDashPTShots**
+PLAYER_NAME | Player first and last name | **leaguedashplayerbiostats/LeagueDashPlayerBioStats**, **leaguedashplayerclutch/LeagueDashPlayerClutch**, **leaguedashplayershotlocations/ShotLocations**, **leaguedashplayerptshot/LeagueDashPTShots**
+PLAYER_WEIGHT | Player weight in pounds | **leaguedashplayerbiostats/LeagueDashPlayerBioStats**
+[PLUS_MINUS](https://stats.nba.com/help/glossary/#+-) | Point differential while on court | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+PLUS_MINUS_RANK | Rank by plus minus | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+[PTS](https://stats.nba.com/help/glossary/#pts) | Points scored | **leaguedashlineups/Lineups**, **leaguedashplayerbiostats/LeagueDashPlayerBioStats**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+PTS_RANK | Rank by points scored | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+[REB](https://stats.nba.com/help/glossary/#reb) | Rebounds | **leaguedashlineups/Lineups**, **leaguedashplayerbiostats/LeagueDashPlayerBioStats**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+REB_RANK | Rank by rebounds | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+[STL](https://stats.nba.com/help/glossary/#stl) | Steals | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+STL_RANK | Rank by steals | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+[TD3](https://stats.nba.com/help/glossary/#td3) | Triple doubles | **leaguedashplayerclutch/LeagueDashPlayerClutch**
+TD3_RANK | Rank by triple doubles | **leaguedashplayerclutch/LeagueDashPlayerClutch**
+TEAM_ABBREVIATION | Abbreviated team identifier | **leaguedashlineups/Lineups**, **leaguedashplayerbiostats/LeagueDashPlayerBioStats**, **leaguedashplayerclutch/LeagueDashPlayerClutch**, **leaguedashplayershotlocations/ShotLocations**
+TEAM_ID | Unique team identifier | **leaguedashlineups/Lineups**, **leaguedashplayerbiostats/LeagueDashPlayerBioStats**, **leaguedashplayerclutch/LeagueDashPlayerClutch**, **leaguedashplayershotlocations/ShotLocations**
+[TS_PCT](https://stats.nba.com/help/glossary/#tspct) | Shooting percentage accounting for free throws and three-point field goals | **leaguedashplayerbiostats/LeagueDashPlayerBioStats**
+[TOV](https://stats.nba.com/help/glossary/#tov) | Turnovers | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+TOV_RANK | Rank by turnovers | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+[USG_PCT](https://stats.nba.com/help/glossary/#usgpct) | Ratio of plays used to possessions | **leaguedashplayerbiostats/LeagueDashPlayerBioStats**
+[W](https://stats.nba.com/help/glossary/#w) | Wins | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+[W_PCT](https://stats.nba.com/help/glossary/#winpct) | Winning percentage | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+W_PCT_RANK | Rank by winning percentage | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
+W_RANK | Rank by wins | **leaguedashlineups/Lineups**, **leaguedashplayerclutch/LeagueDashPlayerClutch**
