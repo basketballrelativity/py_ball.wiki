@@ -53,6 +53,7 @@ DefenseCategory | defense_category | String indicating the shot type of defensiv
 ## Features
 
 Certain endpoints ('leaguedashlineups', 'leaguedashplayerclutch', 'leaguedashplayershotlocations', 'leaguedashplayerstats') require the `MeasureType` parameter, which changes the schema of the table returned. When this occurs, the `MeasureType` column in the features table will show the value for which the feature is returned. The table below shows the valid values of MeasureType for each endpoint:
+
 Endpoint | Valid MeasureType values
 --- | ---
 'leaguedashlineups' | 'Base', 'Advanced', 'Misc', 'Four Factors', 'Scoring', 'Opponent'
@@ -229,7 +230,6 @@ OPP_OREB_RANK | Rank by opponent offensive rebounds | **leaguedashlineups/Lineup
 OPP_PFD_RANK | Rank by opponent personal fouls drawn | **leaguedashlineups/Lineups** | 'Opponent'
 OPP_PF_RANK | Rank by opponent personal fouls | **leaguedashlineups/Lineups** | 'Opponent'
 [OPP_PTS](https://stats.nba.com/help/glossary/#opp_pts) | Opponent points | **leaguedashlineups/Lineups** | 'Opponent'
-
 OPP_PTS_RANK | Rank by opponent points | **leaguedashlineups/Lineups** | 'Opponent'
 [OPP_REB](https://stats.nba.com/help/glossary/#opp_reb) | Opponent rebounds | **leaguedashlineups/Lineups** | 'Opponent'
 OPP_REB_RANK | Rank by opponent rebounds | **leaguedashlineups/Lineups** | 'Opponent'
