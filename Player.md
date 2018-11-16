@@ -2,7 +2,7 @@ This section details all endpoints accessible via the `Player` class in [player.
 
 **Endpoint** | **Description** | **Tables**
 --- | --- | ---
-playercareerstats | Season and career stats for a given player, broken down by season type (including college) | SeasonTotalsRegularSeason, CareerTotalsRegularSeason, SeasonTotalsPostSeason, CareerTotalsPostSeason, SeasonTotalsAllStarSeason, CareerTotalsAllStarSeason, SeasonTotalsCollegeSeason, 'CareerTotalsCollegeSeason, SeasonRankingsRegularSeason, SeasonRankingsPostSeason
+playercareerstats | Season and career stats for a given player, broken down by season type (including college) | SeasonTotalsRegularSeason, CareerTotalsRegularSeason, SeasonTotalsPostSeason, CareerTotalsPostSeason, SeasonTotalsAllStarSeason, CareerTotalsAllStarSeason, SeasonTotalsCollegeSeason, CareerTotalsCollegeSeason, SeasonRankingsRegularSeason, SeasonRankingsPostSeason
 playercompare | Individual and combined (overall) statistics for a given list of players and opposing players | OverallCompare, Individual
 playerdashboardbyclutch | Traditional and rank statistics broken down by different definitions of clutch for a player | 
 playerdashboardbygamesplits | Traditional and rank statistics broken down by different splits (half, quarter, and score differential) | 
