@@ -21,15 +21,37 @@ The following table contains features returned in each table from all endpoints:
 
 Column | Definition | Endpoint/Table
 --- | --- | ---
-EVENTMSGACTIONTYPE | | **playbyplay/PlayByPlay**
-EVENTMSGTYPE | | **playbyplay/PlayByPlay**
-EVENTNUM | | **playbyplay/PlayByPlay**
-GAME_ID | | **playbyplay/PlayByPlay**
-HOMEDESCRIPTION | | **playbyplay/PlayByPlay**
-NEUTRALDESCRIPTION | | **playbyplay/PlayByPlay**
-PCTIMESTRING | | **playbyplay/PlayByPlay**
-PERIOD | | **playbyplay/PlayByPlay**
-SCORE | | **playbyplay/PlayByPlay**
-SCOREMARGIN | | **playbyplay/PlayByPlay**
-VISITORDESCRIPTION | | **playbyplay/PlayByPlay**
-WCTIMESTRING | | **playbyplay/PlayByPlay**
+EVENTMSGACTIONTYPE | Code for message action | **playbyplay/PlayByPlay**, **playbyplayv2/PlayByPlay**
+EVENTMSGTYPE | Code for message | **playbyplay/PlayByPlay**, **playbyplayv2/PlayByPlay**
+EVENTNUM | Number indicating the sequence of events | **playbyplay/PlayByPlay**, **playbyplayv2/PlayByPlay**
+GAME_ID | 10-digit string that represents a unique game | **playbyplay/PlayByPlay**, **playbyplayv2/PlayByPlay**
+HOMEDESCRIPTION | Textual description of the home team actions | **playbyplay/PlayByPlay**, **playbyplayv2/PlayByPlay**
+NEUTRALDESCRIPTION | Textual description of any neutral actions | **playbyplay/PlayByPlay**, **playbyplayv2/PlayByPlay**
+PCTIMESTRING | Play clock time | **playbyplay/PlayByPlay**, **playbyplayv2/PlayByPlay**
+PERIOD | Period | **playbyplay/PlayByPlay**, **playbyplayv2/PlayByPlay**
+PERSON1TYPE | Number indicating person 1 position | **playbyplayv2/PlayByPlay**
+PERSON2TYPE | Number indicating person 2 position | **playbyplayv2/PlayByPlay**
+PERSON3TYPE | Number indicating person 3 position | **playbyplayv2/PlayByPlay**
+PLAYER1_ID | Unique identifier for player 1 | **playbyplayv2/PlayByPlay**
+PLAYER1_NAME | Player 1 first and last name | **playbyplayv2/PlayByPlay**
+PLAYER1_TEAM_ABBREVIATION | Player 1 abbreviated team name | **playbyplayv2/PlayByPlay**
+PLAYER1_TEAM_CITY | Player 1 city | **playbyplayv2/PlayByPlay**
+PLAYER1_TEAM_ID | Unique team identifier of player 1 | **playbyplayv2/PlayByPlay**
+PLAYER1_TEAM_NICKNAME | Nickname for team of player 1 | **playbyplayv2/PlayByPlay**
+PLAYER2_ID | Unique identifier for player 2 | **playbyplayv2/PlayByPlay**
+PLAYER2_NAME | Player 2 first and last name | **playbyplayv2/PlayByPlay**
+PLAYER2_TEAM_ABBREVIATION | Player 2 abbreviated team name | **playbyplayv2/PlayByPlay**
+PLAYER2_TEAM_CITY | Player 2 city | **playbyplayv2/PlayByPlay**
+PLAYER2_TEAM_ID | Unique team identifier for player 2 | **playbyplayv2/PlayByPlay**
+PLAYER2_TEAM_NICKNAME | Nickname for team of player 2 | **playbyplayv2/PlayByPlay**
+PLAYER3_ID | Unique identifier for player 3 | **playbyplayv2/PlayByPlay**
+PLAYER3_NAME | Player 3 first and last name | **playbyplayv2/PlayByPlay**
+PLAYER3_TEAM_ABBREVIATION | Player 3 abbreviated team name | **playbyplayv2/PlayByPlay**
+PLAYER3_TEAM_CITY | Player 3 city | **playbyplayv2/PlayByPlay**
+PLAYER3_TEAM_ID | Unique team identifier for player 3 | **playbyplayv2/PlayByPlay**
+PLAYER3_TEAM_NICKNAME | Nickname for team of player 3 | **playbyplayv2/PlayByPlay**
+SCORE | Score in AWAY SCORE - HOME SCORE format | **playbyplay/PlayByPlay**, **playbyplayv2/PlayByPlay**
+SCOREMARGIN | Score differential relative to the home team | **playbyplay/PlayByPlay**, **playbyplayv2/PlayByPlay**
+VIDEO_AVAILABLE_FLAG | Boolean indicating whether video is available | **playbyplay/AvailableVideo**, **playbyplayv2/AvailableVideo**
+VISITORDESCRIPTION | Textual description of the away team actions | **playbyplay/PlayByPlay**, **playbyplayv2/PlayByPlay**
+WCTIMESTRING | Local time | **playbyplay/PlayByPlay**, **playbyplayv2/PlayByPlay**
