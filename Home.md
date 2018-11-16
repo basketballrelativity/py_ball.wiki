@@ -9,3 +9,4 @@ Welcome to the py_ball wiki! This wiki contains all of the documentation for map
 - [League](https://github.com/basketballrelativity/py_ball/wiki/League)
 - [LeagueDash](https://github.com/basketballrelativity/py_ball/wiki/LeagueDash)
 - [PlayByPlay](https://github.com/basketballrelativity/py_ball/wiki/PlayByPlay)
+- [Player](https://github.com/basketballrelativity/py_ball/wiki/Player)
