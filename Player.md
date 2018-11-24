@@ -116,7 +116,36 @@ OREB_PCT_RANK | Rank by offensive rebound percentage | **playercompare/OverallCo
 ORGANIZATION_ID | Unique college identifier | **playercareerstats/CareerTotalsCollegeSeason** | 
 [PACE](https://stats.nba.com/help/glossary/#pace) | Possessions per 48 minutes | **playercompare/OverallCompare**, **playercompare/Individual** | Advanced
 PACE_RANK | Rank by pace | **playercompare/OverallCompare**, **playercompare/Individual** | Advanced
-
+[PCT_AST_2PM](https://stats.nba.com/help/glossary/#2fgm_pctast) | % of two-point field goals made that are assisted | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+PCT_AST_2PM_RANK | Rank by % of two-point field goals made that are assisted | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+[PCT_AST_3PM](https://stats.nba.com/help/glossary/#3fgm_pctast) | % of three-point field goals made that are assisted | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+PCT_AST_3PM_RANK | Rank by % of three-point field goals made that are assisted | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+[PCT_AST_FGM](https://stats.nba.com/help/glossary/#fgm_pctast) | % of field goals made that are assisted | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+PCT_AST_FGM_RANK | Rank by % of field goals made that are assisted | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+[PCT_FGA_2PT](https://stats.nba.com/help/glossary/#pctfga_2pt) | % of field goals attempted that are two-point field goal attempts | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+PCT_FGA_2PT_RANK | Rank by % of field goals attempted that are two-point field goal attempts | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+[PCT_FGA_3PT](https://stats.nba.com/help/glossary/#pctfga_3pt) | % of field goals attempted that are three-point field goal attempts | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+PCT_FGA_3PT_RANK | Rank by % of field goals attempted that are three-point field goal attempts | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+[PCT_PTS_2PT](https://stats.nba.com/help/glossary/#pctpts_2pt) | % of points that are from two-point field goals | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+[PCT_PTS_2PT_MR](https://stats.nba.com/help/glossary/#pctpts_2pt_mr) | % of points that are from mid-range field goals | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+PCT_PTS_2PT_MR_RANK | Rank by % of points that are from mid-range field goals | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+PCT_PTS_2PT_RANK | Rank by % of points that are from two-point field goals | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+[PCT_PTS_3PT](https://stats.nba.com/help/glossary/#pctpts_3pt) | % of points that are from three-point field goals  | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+PCT_PTS_3PT_RANK | Rank by % of points that are from three-point field goals | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+[PCT_PTS_FB](https://stats.nba.com/help/glossary/#pctpts_fbps) | % of points that are from fast break opportunities | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+PCT_PTS_FB_RANK | Rank by % of points that are from fast break opportunities | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+[PCT_PTS_FT](https://stats.nba.com/help/glossary/#pctpts_ft) | % of points that are from free throws | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+PCT_PTS_FT_RANK | Rank by % of points that are from free throws | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+[PCT_PTS_OFF_TOV](https://stats.nba.com/help/glossary/#pctpts_off_to) | % of points that are off turnovers | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+PCT_PTS_OFF_TOV_RANK | Rank by % of points that are off turnovers | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+[PCT_PTS_PAINT](https://stats.nba.com/help/glossary/#pctpts_pitp) | % of points that are from the paint | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+PCT_PTS_PAINT_RANK | % of points that are from the paint | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+[PCT_UAST_2PM](https://stats.nba.com/help/glossary/#2fgm_pctuast) | % of two-point field goals made that are unassisted | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+PCT_UAST_2PM_RANK | Rank by % of two-point field goals made that are unassisted | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+[PCT_UAST_3PM](https://stats.nba.com/help/glossary/#3fgm_pctuast) | % of three-point field goals made that are unassisted | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+PCT_UAST_3PM_RANK | Rank by % of three-point field goals made that are unassisted | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+[PCT_UAST_FGM](https://stats.nba.com/help/glossary/#fgm_pctuast) | % of field goals made that are unassisted | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+PCT_UAST_FGM_RANK | Rank by % of field goals made that are unassisted | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
 [PF](https://stats.nba.com/help/glossary/#pf) | Personal fouls | **playercareerstats/SeasonTotalsRegularSeason**, **playercareerstats/CareerTotalsRegularSeason**, **playercareerstats/SeasonTotalsPostSeason**, **playercareerstats/CareerTotalsPostSeason**, **playercareerstats/SeasonTotalsAllStarSeason**, **playercareerstats/CareerTotalsAllStarSeason**, **playercareerstats/SeasonTotalsCollegeSeason**, **playercareerstats/CareerTotalsCollegeSeason**, **playercompare/OverallCompare**, **playercompare/Individual** | Base, Misc
 [PFD](https://stats.nba.com/help/glossary/#pfd) | Personal fouls drawn | **playercompare/OverallCompare**, **playercompare/Individual** | Base, Misc
 PFD_RANK | Rank by personal fouls drawn | **playercompare/OverallCompare**, **playercompare/Individual** | Misc
@@ -170,5 +199,5 @@ TS_PCT_RANK | Rank by true shooting percentage | **playercompare/OverallCompare*
 [USG_PCT](https://stats.nba.com/help/glossary/#usgpct) | Ratio of plays used to possessions | **playercompare/OverallCompare**, **playercompare/Individual** | Advanced
 USG_PCT_RANK | Rank by ratio of plays used to possessions | **playercompare/OverallCompare**, **playercompare/Individual** | Advanced
 [W_PCT](https://stats.nba.com/help/glossary/#winpct) | Winning percentage | **playercompare/OverallCompare**, **playercompare/Individual** | Advanced
-W_PCT_RANK | Rank by winning percentage | **playercompare/Individual** | Misc
-W_RANK | Rank by wins | **playercompare/OverallCompare**, **playercompare/Individual** | Advanced, Misc
+W_PCT_RANK | Rank by winning percentage | **playercompare/OverallCompare**, **playercompare/Individual** | Misc, Scoring
+W_RANK | Rank by wins | **playercompare/OverallCompare**, **playercompare/Individual** | Advanced, Misc, Scoring
