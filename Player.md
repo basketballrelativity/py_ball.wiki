@@ -67,7 +67,7 @@ BLKA_RANK | Rank by blocks against | **playercompare/Individual** | Misc
 BLK_RANK | Rank by blocks | **playercompare/Individual** | Misc
 [DEF_RATING](https://stats.nba.com/help/glossary/#defrtg) | Points allowed per 100 possessions | **playercompare/OverallCompare**, **playercompare/Individual** | Advanced
 DEF_RATING_RANK | Rank by defensive rating | **playercompare/OverallCompare**, **playercompare/Individual** | 'Advanced'
-DESCRIPTION | Textual description of the statistics returned in the table | **playercompare/OverallCompare**, **playercompare/Individual** | Base, Advanced, Misc, Scoring
+DESCRIPTION | Textual description of the statistics returned in the table | **playercompare/OverallCompare**, **playercompare/Individual** | Base, Advanced, Misc, Scoring, Usage
 [DREB](https://stats.nba.com/help/glossary/#dreb) | Defensive rebounds | **playercareerstats/SeasonTotalsRegularSeason**, **playercareerstats/CareerTotalsRegularSeason**, **playercareerstats/SeasonTotalsPostSeason**, **playercareerstats/CareerTotalsPostSeason**, **playercareerstats/SeasonTotalsAllStarSeason**, **playercareerstats/CareerTotalsAllStarSeason**, **playercareerstats/SeasonTotalsCollegeSeason**, **playercareerstats/CareerTotalsCollegeSeason**, **playercompare/OverallCompare**, **playercompare/Individual** | Base
 [DREB_PCT](https://stats.nba.com/help/glossary/#drebpct) | Ratio of defensive rebounds to available defensive rebounds | **playercompare/OverallCompare**, **playercompare/Individual** | Advanced
 DREB_PCT_RANK | Rank by defensive rebound percentage | **playercompare/OverallCompare**, **playercompare/Individual** | Advanced
@@ -89,13 +89,13 @@ FG_PCT_RANK | Rank by field goal percentage | **playercompare/OverallCompare**, 
 [FTM](https://stats.nba.com/help/glossary/#ftm) | Made free throws | **playercareerstats/SeasonTotalsRegularSeason**, **playercareerstats/CareerTotalsRegularSeason**, **playercareerstats/SeasonTotalsPostSeason**, **playercareerstats/CareerTotalsPostSeason**, **playercareerstats/SeasonTotalsAllStarSeason**, **playercareerstats/CareerTotalsAllStarSeason**, **playercareerstats/SeasonTotalsCollegeSeason**, **playercareerstats/CareerTotalsCollegeSeason**, **playercompare/OverallCompare**, **playercompare/Individual** | Base
 [FT_PCT](https://stats.nba.com/help/glossary/#ftpct) | Free throw percentage | **playercareerstats/SeasonTotalsRegularSeason**, **playercareerstats/CareerTotalsRegularSeason**, **playercareerstats/SeasonTotalsPostSeason**, **playercareerstats/CareerTotalsPostSeason**, **playercareerstats/SeasonTotalsAllStarSeason**, **playercareerstats/CareerTotalsAllStarSeason**, **playercareerstats/SeasonTotalsCollegeSeason**, **playercareerstats/CareerTotalsCollegeSeason**, **playercompare/OverallCompare**, **playercompare/Individual** | Base
 [GP](https://stats.nba.com/help/glossary/#gp) | Games played | **playercareerstats/SeasonTotalsRegularSeason**, **playercareerstats/CareerTotalsRegularSeason**, **playercareerstats/SeasonTotalsPostSeason**, **playercareerstats/CareerTotalsPostSeason**, **playercareerstats/SeasonTotalsAllStarSeason**, **playercareerstats/CareerTotalsAllStarSeason**, **playercareerstats/SeasonTotalsCollegeSeason**, **playercareerstats/CareerTotalsCollegeSeason**, **playercareerstats/SeasonRankingsRegularSeason**, **playercareerstats/SeasonRankingsPostSeason** | 
-GP_RANK | Rank by games played | **playercompare/OverallCompare**, **playercompare/Individual | Advanced, Misc, Scoring
-GROUP_SET | Type of group | **playercompare/OverallCompare**, **playercompare/Individual** | Base, Advanced, Misc, Scoring
+GP_RANK | Rank by games played | **playercompare/OverallCompare**, **playercompare/Individual | Advanced, Misc, Scoring, Usage
+GROUP_SET | Type of group | **playercompare/OverallCompare**, **playercompare/Individual** | Base, Advanced, Misc, Scoring, Usage
 GS | Games started | **playercareerstats/SeasonTotalsRegularSeason**, **playercareerstats/CareerTotalsRegularSeason**, **playercareerstats/SeasonTotalsPostSeason**, **playercareerstats/CareerTotalsPostSeason**, **playercareerstats/SeasonTotalsAllStarSeason**, **playercareerstats/CareerTotalsAllStarSeason**, **playercareerstats/SeasonTotalsCollegeSeason**, **playercareerstats/CareerTotalsCollegeSeason**, **playercareerstats/SeasonRankingsRegularSeason**, **playercareerstats/SeasonRankingsPostSeason** |
-L_RANK | Rank by losses | **playercompare/OverallCompare**, **playercompare/Individual** | Advanced, Misc, Scoring
+L_RANK | Rank by losses | **playercompare/OverallCompare**, **playercompare/Individual** | Advanced, Misc, Scoring, Usage
 LEAGUE_ID | Unique league identifier | **playercareerstats/SeasonTotalsRegularSeason**, **playercareerstats/CareerTotalsRegularSeason**, **playercareerstats/SeasonTotalsPostSeason**, **playercareerstats/CareerTotalsPostSeason**, **playercareerstats/SeasonTotalsAllStarSeason**, **playercareerstats/CareerTotalsAllStarSeason**, **playercareerstats/SeasonTotalsCollegeSeason**, **playercareerstats/CareerTotalsCollegeSeason**, **playercareerstats/SeasonRankingsRegularSeason**, **playercareerstats/SeasonRankingsPostSeason** | 
-[MIN](https://stats.nba.com/help/glossary/#min) | Minutes played | **playercareerstats/SeasonTotalsRegularSeason**, **playercareerstats/CareerTotalsRegularSeason**, **playercareerstats/SeasonTotalsPostSeason**, **playercareerstats/CareerTotalsPostSeason**, **playercareerstats/SeasonTotalsAllStarSeason**, **playercareerstats/CareerTotalsAllStarSeason**, **playercareerstats/SeasonTotalsCollegeSeason**, **playercareerstats/CareerTotalsCollegeSeason**, **playercompare/OverallCompare**, **playercompare/Individual** | Base, Advanced, Misc, Scoring
-MIN_RANK | Rank by minutes played | **playercompare/OverallCompare**, **playercompare/Individual** | Advanced, Misc, Scoring
+[MIN](https://stats.nba.com/help/glossary/#min) | Minutes played | **playercareerstats/SeasonTotalsRegularSeason**, **playercareerstats/CareerTotalsRegularSeason**, **playercareerstats/SeasonTotalsPostSeason**, **playercareerstats/CareerTotalsPostSeason**, **playercareerstats/SeasonTotalsAllStarSeason**, **playercareerstats/CareerTotalsAllStarSeason**, **playercareerstats/SeasonTotalsCollegeSeason**, **playercareerstats/CareerTotalsCollegeSeason**, **playercompare/OverallCompare**, **playercompare/Individual** | Base, Advanced, Misc, Scoring, Usage
+MIN_RANK | Rank by minutes played | **playercompare/OverallCompare**, **playercompare/Individual** | Advanced, Misc, Scoring, Usage
 [NBA_FANTASY_POINTS](https://stats.nba.com/help/glossary/#fp) | Fantasy points | **playercompare/Individual** | Misc
 NBA_FANTASY_PTS_RANK | Rank by fantasy points | **playercompare/Individual** | Misc
 [NET_RATING](https://stats.nba.com/help/glossary/#netrtg) | Point differential per 100 possessions | **playercompare/OverallCompare**, **playercompare/Individual** | Advanced
@@ -116,16 +116,44 @@ OREB_PCT_RANK | Rank by offensive rebound percentage | **playercompare/OverallCo
 ORGANIZATION_ID | Unique college identifier | **playercareerstats/CareerTotalsCollegeSeason** | 
 [PACE](https://stats.nba.com/help/glossary/#pace) | Possessions per 48 minutes | **playercompare/OverallCompare**, **playercompare/Individual** | Advanced
 PACE_RANK | Rank by pace | **playercompare/OverallCompare**, **playercompare/Individual** | Advanced
+[PCT_AST](https://stats.nba.com/help/glossary/#pctast) | % of team's assists while on court | **playercompare/OverallCompare** | Usage
+PCT_AST_RANK | Rank by % of team's assists while on court | **playercompare/OverallCompare** | Usage
 [PCT_AST_2PM](https://stats.nba.com/help/glossary/#2fgm_pctast) | % of two-point field goals made that are assisted | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
 PCT_AST_2PM_RANK | Rank by % of two-point field goals made that are assisted | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
 [PCT_AST_3PM](https://stats.nba.com/help/glossary/#3fgm_pctast) | % of three-point field goals made that are assisted | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
 PCT_AST_3PM_RANK | Rank by % of three-point field goals made that are assisted | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
 [PCT_AST_FGM](https://stats.nba.com/help/glossary/#fgm_pctast) | % of field goals made that are assisted | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
 PCT_AST_FGM_RANK | Rank by % of field goals made that are assisted | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+[PCT_BLK](https://stats.nba.com/help/glossary/#pctblk) | % of team's blocks while on court | **playercompare/OverallCompare** | Usage
+[PCT_BLKA](https://stats.nba.com/help/glossary/#pctblka) | % of team's own blocked attempts while on court | **playercompare/OverallCompare** | Usage
+PCT_BLK_RANK | Rank by % of team's blocks while on court | **playercompare/OverallCompare** | Usage
+PCT_BLKA_RANK | Rank by % of team's own blocked attempts while on court | **playercompare/OverallCompare** | Usage
+[PCT_DREB](https://stats.nba.com/help/glossary/#pctdreb) | % of team's defensive rebounds while on court | **playercompare/OverallCompare** | Usage
+PCT_DREB_RANK | Rank by % of team's defensive rebounds while on court | **playercompare/OverallCompare** | Usage
+[PCT_FG3A](https://stats.nba.com/help/glossary/#pct3pa) | % of team's three-point field goal attempts while on court | **playercompare/OverallCompare** | Usage
+PCT_FG3A_RANK | Rank by % of team's three-point field goal attempts while on court | **playercompare/OverallCompare** | Usage
+[PCT_FG3M](https://stats.nba.com/help/glossary/#pct3pm) | % of team's made three-point field goal attempts while on court | **playercompare/OverallCompare** | Usage
+PCT_FG3M_RANK | Rank by % of team's made three-point field goal attempts while on court | **playercompare/OverallCompare** | Usage
+[PCT_FGA](https://stats.nba.com/help/glossary/#pctfga) | % of team's field goal attempts while on court | **playercompare/OverallCompare** | Usage
+PCT_FGA_RANK | Rank by % of team's field goal attempts while on court | **playercompare/OverallCompare** | Usage
 [PCT_FGA_2PT](https://stats.nba.com/help/glossary/#pctfga_2pt) | % of field goals attempted that are two-point field goal attempts | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
 PCT_FGA_2PT_RANK | Rank by % of field goals attempted that are two-point field goal attempts | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
 [PCT_FGA_3PT](https://stats.nba.com/help/glossary/#pctfga_3pt) | % of field goals attempted that are three-point field goal attempts | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
 PCT_FGA_3PT_RANK | Rank by % of field goals attempted that are three-point field goal attempts | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+[PCT_FGM](https://stats.nba.com/help/glossary/#pctfgm) | % of team's made field goal attempts while on court | **playercompare/OverallCompare** | Usage
+PCT_FGM_RANK | Rank by % of team's made field goal attempts while on court | **playercompare/OverallCompare** | Usage
+[PCT_FTA](https://stats.nba.com/help/glossary/#pctfta) | % of team's free throw attempts while on court | **playercompare/OverallCompare** | Usage
+PCT_FTA_RANK | Rank by % of team's free throw attempts while on court | **playercompare/OverallCompare** | Usage
+[PCT_FTM](https://stats.nba.com/help/glossary/#pctftm) | % of team's made free throw attempts while on court | **playercompare/OverallCompare** | Usage
+PCT_FTM_RANK | Rank by % of team's made free throw attempts while on court | **playercompare/OverallCompare** | Usage
+[PCT_OREB](https://stats.nba.com/help/glossary/#pctoreb) | % of team's offensive rebounds while on court | **playercompare/OverallCompare** | Usage
+PCT_OREB_RANK | % of team's offensive rebounds while on court | **playercompare/OverallCompare** | Usage
+[PCT_PF](https://stats.nba.com/help/glossary/#pctpf) | % of team's personal fouls while on court | **playercompare/OverallCompare** | Usage
+[PCT_PFD](https://stats.nba.com/help/glossary/#pctpfd) | % of team's personal fouls drawn while on court | **playercompare/OverallCompare** | Usage
+PCT_PF_RANK | Rank by % of team's personal fouls while on court | **playercompare/OverallCompare** | Usage
+PCT_PFD_RANK | Rank by % of team's personal fouls drawn while on court | **playercompare/OverallCompare** | Usage
+[PCT_PTS](https://stats.nba.com/help/glossary/#pctpts) | % of team's points while on court | **playercompare/OverallCompare** | Usage
+PCT_PTS_RANK | Rank by % of team's points while on court | **playercompare/OverallCompare** | Usage
 [PCT_PTS_2PT](https://stats.nba.com/help/glossary/#pctpts_2pt) | % of points that are from two-point field goals | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
 [PCT_PTS_2PT_MR](https://stats.nba.com/help/glossary/#pctpts_2pt_mr) | % of points that are from mid-range field goals | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
 PCT_PTS_2PT_MR_RANK | Rank by % of points that are from mid-range field goals | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
@@ -140,6 +168,10 @@ PCT_PTS_FT_RANK | Rank by % of points that are from free throws | **playercompar
 PCT_PTS_OFF_TOV_RANK | Rank by % of points that are off turnovers | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
 [PCT_PTS_PAINT](https://stats.nba.com/help/glossary/#pctpts_pitp) | % of points that are from the paint | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
 PCT_PTS_PAINT_RANK | % of points that are from the paint | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
+[PCT_STL](https://stats.nba.com/help/glossary/#pctstl) | % of team's steals while on court | **playercompare/OverallCompare** | Usage
+PCT_STL_RANK | Rank by % of team's steals while on court | **playercompare/OverallCompare** | Usage
+[PCT_TOV](https://stats.nba.com/help/glossary/#pcttov) | % of team's turnovers while on court | **playercompare/OverallCompare** | Usage
+PCT_TOV_RANK | Rank by % of team's turnovers while on court | **playercompare/OverallCompare** | Usage
 [PCT_UAST_2PM](https://stats.nba.com/help/glossary/#2fgm_pctuast) | % of two-point field goals made that are unassisted | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
 PCT_UAST_2PM_RANK | Rank by % of two-point field goals made that are unassisted | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
 [PCT_UAST_3PM](https://stats.nba.com/help/glossary/#3fgm_pctuast) | % of three-point field goals made that are unassisted | **playercompare/OverallCompare**, **playercompare/Individual** | Scoring
@@ -196,8 +228,8 @@ TM_TOV_PCT_RANK | Rank by team turnovers to possessions | **playercompare/Overal
 [TOV](https://stats.nba.com/help/glossary/#tov) | Turnovers | **playercareerstats/SeasonTotalsRegularSeason**, **playercareerstats/CareerTotalsRegularSeason**, **playercareerstats/SeasonTotalsPostSeason**, **playercareerstats/CareerTotalsPostSeason**, **playercareerstats/SeasonTotalsAllStarSeason**, **playercareerstats/CareerTotalsAllStarSeason**, **playercareerstats/SeasonTotalsCollegeSeason**, **playercareerstats/CareerTotalsCollegeSeason**, **playercompare/OverallCompare**, **playercompare/Individual** | Base
 [TS_PCT](https://stats.nba.com/help/glossary/#tspct) | Shooting percentage accounting for free throws and three-point field goals | **playercompare/OverallCompare**, **playercompare/Individual** | Advanced
 TS_PCT_RANK | Rank by true shooting percentage | **playercompare/OverallCompare**, **playercompare/Individual** | Advanced
-[USG_PCT](https://stats.nba.com/help/glossary/#usgpct) | Ratio of plays used to possessions | **playercompare/OverallCompare**, **playercompare/Individual** | Advanced
-USG_PCT_RANK | Rank by ratio of plays used to possessions | **playercompare/OverallCompare**, **playercompare/Individual** | Advanced
+[USG_PCT](https://stats.nba.com/help/glossary/#usgpct) | Ratio of plays used to possessions | **playercompare/OverallCompare**, **playercompare/Individual** | Advanced, Usage
+USG_PCT_RANK | Rank by ratio of plays used to possessions | **playercompare/OverallCompare**, **playercompare/Individual** | Advanced, Usage
 [W_PCT](https://stats.nba.com/help/glossary/#winpct) | Winning percentage | **playercompare/OverallCompare**, **playercompare/Individual** | Advanced
-W_PCT_RANK | Rank by winning percentage | **playercompare/OverallCompare**, **playercompare/Individual** | Misc, Scoring
-W_RANK | Rank by wins | **playercompare/OverallCompare**, **playercompare/Individual** | Advanced, Misc, Scoring
+W_PCT_RANK | Rank by winning percentage | **playercompare/OverallCompare**, **playercompare/Individual** | Misc, Scoring, Usage
+W_RANK | Rank by wins | **playercompare/OverallCompare**, **playercompare/Individual** | Advanced, Misc, Scoring, Usage
