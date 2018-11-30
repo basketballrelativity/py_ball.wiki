@@ -41,14 +41,15 @@ VsConference | vs_conference | String indicating the conference of the opposing 
 
 ## Features
 
-Certain endpoints ('playercompare', 'playerdashboardbyclutch', 'playerdashboardbygamesplits', 'playerdashboardbygeneralsplits', 'playerdashboardbylastngames', 'playerdashboardbyopponent') require the `MeasureType` parameter, which changes the schema of the table returned. When this occurs, the `MeasureType` column in the features table will show the value for which the feature is returned. The table below shows the valid values of MeasureType for each endpoint:
+Certain endpoints ('playercompare', 'playerdashboardbyclutch', 'playerdashboardbygamesplits', 'playerdashboardbygeneralsplits', 'playerdashboardbylastngames', 'playerdashboardbyopponent',
+'playerdashboardbyshootingsplits', 'playerdashboardbyteamperformance', 'playerdashboardbyyearoveryear', 'playervsplayer') require the `MeasureType` parameter, which changes the schema of the table returned. When this occurs, the `MeasureType` column in the features table will show the value for which the feature is returned. The valid values of MeasureType for the endpoints above are:
 
-Endpoint | Valid MeasureType values
---- | ---
-'leaguedashlineups' | 'Base', 'Advanced', 'Misc', 'Four Factors', 'Scoring', 'Opponent'
-'leaguedashplayerclutch' | 'Base', 'Advanced', 'Misc', 'Scoring', 'Usage'
-'leaguedashplayershotlocations' | 'Base', 'Opponent'
-'leaguedashplayerstats' | 'Base', 'Advanced', 'Misc', 'Scoring', 'Usage', 'Defense'
+- Base
+- Advanced
+- Misc
+- Scoring
+- Opponent
+- Usage
 
 The following table contains features returned in each table from all endpoints.
 
