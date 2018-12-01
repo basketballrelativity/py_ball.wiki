@@ -11,3 +11,4 @@ Welcome to the py_ball wiki! This wiki contains all of the documentation for map
 - [PlayByPlay](https://github.com/basketballrelativity/py_ball/wiki/PlayByPlay)
 - [Player](https://github.com/basketballrelativity/py_ball/wiki/Player)
 - [ScoreBoard](https://github.com/basketballrelativity/py_ball/wiki/ScoreBoard)
+- [Team](https://github.com/basketballrelativity/py_ball/wiki/Team)
