@@ -1,5 +1,9 @@
 Welcome to the `py_ball` wiki! This wiki contains all of the documentation for mapped API endpoints and parameters.
 
+## Class Documentation
+
+For specific functionality of the classes within `py_ball`, please visit the package documentation [here](https://basketballrelativity.github.io/py_ball/_build/html/index.html). This documentation echoes the docstrings in each of the functions/classes in the package. The table of contents below documents the endpoints, parameters, and tables available.
+
 ## Table of Contents
 
 - [BoxScore](https://github.com/basketballrelativity/py_ball/wiki/BoxScore)
