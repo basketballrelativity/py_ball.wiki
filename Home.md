@@ -15,4 +15,5 @@ For specific functionality of the classes within `py_ball`, please visit the pac
 - [PlayByPlay](https://github.com/basketballrelativity/py_ball/wiki/PlayByPlay)
 - [Player](https://github.com/basketballrelativity/py_ball/wiki/Player)
 - [ScoreBoard](https://github.com/basketballrelativity/py_ball/wiki/ScoreBoard)
+- [Shots](https://github.com/basketballrelativity/py_ball/wiki/Shots)
 - [Team](https://github.com/basketballrelativity/py_ball/wiki/Team)
