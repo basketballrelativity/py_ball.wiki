@@ -27,7 +27,7 @@ The `Player` endpoints require the corresponding parameters below:
 
 **API Param** | **Class Param** | **Definition** | **Valid Values** | **Required**
 --- | --- | --- | --- | --- 
-LeagueID | league_id | String of a two-digit number corresponding to the league. '00' is the NBA, '10' is the WNBA, and '01' is the ABA | '00', '01', '10' | All
+LeagueID | league_id | String of a two-digit number corresponding to the league. '00' is the NBA, '10' is the WNBA, '01' is the ABA, and '20' is the G-League | '00', '01', '10', '20' | All
 PlayerID | player_id | String of an integer corresponding to a player ID for a given player | | All
 PlayerIDList | player_id_list | String of a comma-separated list of player IDs for player comparisons to the players given in **vs_player_id_list** | | 'playercompare'
 VsPlayerIDList | vs_player_id_list | String of a comma-separated list of player IDs for player comparisons to the players given in **player_id_list** | | 'playercompare'
