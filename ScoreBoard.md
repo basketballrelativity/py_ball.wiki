@@ -11,7 +11,7 @@ The `ScoreBoard` endpoints require the corresponding parameters below:
 
 **API Param** | **Class Param** | **Definition** | **Valid Values** | **Required**
 --- | --- | --- | --- | --- 
-LeagueID | league_id | String of a two-digit number corresponding to the league. '00' is the NBA, '10' is the WNBA, and '01' is the ABA | '00', '01', '10' | All
+LeagueID | league_id | String of a two-digit number corresponding to the league. '00' is the NBA, '10' is the WNBA, '01' is the ABA, and '20' is the G-League | '00', '01', '10', '20' | All
 GameDate | game_date | String of a date formatted as 'MM/DD/YYYY' representing the date for which data is desired | 'MM/DD/YYYY' | All
 DayOffset | day_offset | String of an integer representing days from or before the date given in **game_date** for which data is desired. Positive values indicate days into the future, zero represents the current day, and negative values indicate days into the past | Integers | All
 
