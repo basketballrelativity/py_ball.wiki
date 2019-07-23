@@ -2,8 +2,8 @@ This section details all the images accessible via the `Headshot` and `Logo` cla
 
 **Class** | **Description** | **Leagues**
 --- | --- | ---
-Headshot | Headshot images of players | NBA, WNBA
-Logo | Logo images | NBA*, WNBA
+Headshot | Headshot images of players | NBA, WNBA, G-League
+Logo | Logo images | NBA*, WNBA, G-League
 
 *NBA logos are available historically
 
@@ -13,7 +13,7 @@ The classes require the corresponding parameters below:
 
 **Class Param** | **Definition** | **Valid Values** | **Required**
 --- | --- | --- | --- 
-league | String, either 'WNBA' or 'NBA' to the league in which the desired player or team plays | 'NBA', 'WNBA' | Headshot, Logo
+league | String, either 'WNBA', 'G', or 'NBA' to the league in which the desired player or team plays | 'NBA', 'WNBA', 'G' | Headshot, Logo
 player_id | String of an integer corresponding to a player ID for a given player. Valid only for NBA/WNBA headshots | | Headshot
 team_id | String of a 10-digit integer that uniquely identifies a team for which data is to be returned. Valid only for NBA headshots and NBA/WNBA logos | | Headshot, Logo
 season | String of a year in YYYY format corresponding to the year in which the NBA season begins. Valid only for NBA headshots | 'YYYY' | Headshot
