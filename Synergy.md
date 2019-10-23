@@ -21,7 +21,7 @@ TypeGrouping | type_grouping | String indicating the side of the ball for the st
 ## Features
 
 Column | Definition | Endpoint/Table |
---- | --- | --- | ---
+--- | --- | ---
 SEASON_ID | String of a year season in a XYYYY format. X indicates the season type ('1' for preseason, '2' for regular season, '4' for the playoffs). For example, '22017' is a valid value of **season_id** and represents the 2017-18 NBA regular season. | **synergyplaytypes/SynergyPlayType**
 PLAYER_ID | String of an integer corresponding to a player ID for a given player | **synergyplaytypes/SynergyPlayType**
 PLAYER_NAME | Name of player | **synergyplaytypes/SynergyPlayType**
