@@ -17,4 +17,5 @@ For specific functionality of the classes within `py_ball`, please visit the pac
 - [Salaries](https://github.com/basketballrelativity/py_ball/wiki/Salaries)
 - [ScoreBoard](https://github.com/basketballrelativity/py_ball/wiki/ScoreBoard)
 - [Shots](https://github.com/basketballrelativity/py_ball/wiki/Shots)
+- [Synergy](https://github.com/basketballrelativity/py_ball/wiki/Synergy)
 - [Team](https://github.com/basketballrelativity/py_ball/wiki/Team)
