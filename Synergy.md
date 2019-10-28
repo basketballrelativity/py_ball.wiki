@@ -45,4 +45,4 @@ SCORE_POSS_PCT | Scoring frequency | **synergyplaytypes/SynergyPlayType**
 [PTS](https://stats.nba.com/help/glossary/#pts) | Points | **synergyplaytypes/SynergyPlayType**
 [FGM](https://stats.nba.com/help/glossary/#fgm) | Field goals made | **synergyplaytypes/SynergyPlayType**
 [FGA](https://stats.nba.com/help/glossary/#fga) | Field goals attempted | **synergyplaytypes/SynergyPlayType**
-FGMX | | **synergyplaytypes/SynergyPlayType**
+FGMX | Field goals missed | **synergyplaytypes/SynergyPlayType**
