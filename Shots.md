@@ -2,7 +2,7 @@ This section details all endpoints accessible via the `Shots` class in [wnba_sho
 
 **Endpoint** | **Description** |
 --- | --- |
-pbp | Game play-by-play with basic fields, such as play desscription, score, period, and game time |
+pbp | Game play-by-play with basic fields, such as play description, score, period, and game time |
 
 ## Parameters
 
