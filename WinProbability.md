@@ -19,6 +19,7 @@ wp = winprobability.WinProbability(game_id="0021900973", headers=HEADERS)
 
 fig = wp.probs(get_values=False) # If get_values = False, a matplotlib.figure.Figure object of the win probability plot is returned
 times, probs_home, probs_away, team_abr = wp.probs(get_values=True) # If get_values = True, four objects are returned
+
 # times (list): list of times for which win probability is calculated. The units are seconds remaining in the game
 # probs_home (list): list of win probability values for the home team
 # probs_away (list): list of win probability values for the away team
