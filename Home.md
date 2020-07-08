@@ -19,3 +19,4 @@ For specific functionality of the classes within `py_ball`, please visit the pac
 - [Shots](https://github.com/basketballrelativity/py_ball/wiki/Shots)
 - [Synergy](https://github.com/basketballrelativity/py_ball/wiki/Synergy)
 - [Team](https://github.com/basketballrelativity/py_ball/wiki/Team)
+- [WinProbability](https://github.com/basketballrelativity/py_ball/wiki/WinProbability)
