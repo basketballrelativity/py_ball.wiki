@@ -25,3 +25,5 @@ times, probs_home, probs_away, team_abr = wp.probs(get_values=True) # If get_val
 # probs_away (list): list of win probability values for the away team
 # team_abr (list): list of team abbreviations with the home team in the first index and the away team in the second index
 ```
+
+See the [py_ball README](https://github.com/basketballrelativity/py_ball/blob/master/README.md) file for information on request headers.
