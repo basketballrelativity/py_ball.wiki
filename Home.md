@@ -12,7 +12,7 @@ For specific functionality of the classes within `py_ball`, please visit the pac
 - [LeaderBoard](https://github.com/basketballrelativity/py_ball/wiki/LeaderBoard)
 - [League](https://github.com/basketballrelativity/py_ball/wiki/League)
 - [LeagueDash](https://github.com/basketballrelativity/py_ball/wiki/LeagueDash)
-- [LeagueHustle](https://github.com/basketballrelativity/py_ball/wiki/League-Hustle)
+- [LeagueHustle](https://github.com/basketballrelativity/py_ball/wiki/LeagueHustle)
 - [PlayByPlay](https://github.com/basketballrelativity/py_ball/wiki/PlayByPlay)
 - [Player](https://github.com/basketballrelativity/py_ball/wiki/Player)
 - [Salaries](https://github.com/basketballrelativity/py_ball/wiki/Salaries)
