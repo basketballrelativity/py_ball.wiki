@@ -3,6 +3,7 @@ This section details all endpoints accessible via the `LeagueHustle` class in [l
 **Endpoint** | **Description** | **Tables**
 --- | --- | ---
 leaguehustlestatsplayer | Hustle-related statistics by player | HustleStatsPlayer
+leaguehustlestatsteam | Hustle-related statistics by team | HustleStatsTeam
 
 ## Parameters
 
@@ -41,31 +42,32 @@ The following table contains features returned in each table from all endpoints.
 Column | Definition | Endpoint/Table
 --- | --- | ---
 AGE | Player age | **leaguehustlestatsplayer/HustleStatsPlayer**
-[BOXOUTS](https://www.nba.com/stats/help/glossary/#boxouts) | The number of boxouts by a player or team | **leaguehustlestatsplayer/HustleStatsPlayer**
+[BOXOUTS](https://www.nba.com/stats/help/glossary/#boxouts) | The number of boxouts by a player or team | **leaguehustlestatsplayer/HustleStatsPlayer**, **leaguehustlestatsteam/HustleStatsTeam**
 BOX_OUT_PLAYER_REBS | The number of rebounds by a player on boxouts by the same player | **leaguehustlestatsplayer/HustleStatsPlayer**
 BOX_OUT_PLAYER_TEAM_REBS | The number of team rebounds on boxouts by a player or team | **leaguehustlestatsplayer/HustleStatsPlayer**
-[CHARGES_DRAWN](https://www.nba.com/stats/help/glossary/#charges_drawn) | The number of charges drawn by a player or team | **leaguehustlestatsplayer/HustleStatsPlayer**
-[CONTESTED_SHOTS](https://www.nba.com/stats/help/glossary/#contested_shots) | The number of times a player or team contests a shot | **leaguehustlestatsplayer/HustleStatsPlayer**
-CONTESTED_SHOTS_2PT | The number of times a player or team contests a two-point shot | **leaguehustlestatsplayer/HustleStatsPlayer**
-CONTESTED_SHOTS_3PT | The number of times a player or team contests a three-point shot | **leaguehustlestatsplayer/HustleStatsPlayer**
-[DEF_BOXOUTS](https://www.nba.com/stats/help/glossary/#boxouts) | The number of defensive boxouts by a player or team | **leaguehustlestatsplayer/HustleStatsPlayer**
-[DEF_LOOSE_BALLS_RECOVERED](https://www.nba.com/stats/help/glossary/#loose_balls_recovered) | Loose balls recovered while on defense | **leaguehustlestatsplayer/HustleStatsPlayer**
-[DEFLECTIONS](https://www.nba.com/stats/help/glossary/#deflections) | The number of times a player or team touches a non-shot attempt | **leaguehustlestatsplayer/HustleStatsPlayer**
+[CHARGES_DRAWN](https://www.nba.com/stats/help/glossary/#charges_drawn) | The number of charges drawn by a player or team | **leaguehustlestatsplayer/HustleStatsPlayer**, **leaguehustlestatsteam/HustleStatsTeam**
+[CONTESTED_SHOTS](https://www.nba.com/stats/help/glossary/#contested_shots) | The number of times a player or team contests a shot | **leaguehustlestatsplayer/HustleStatsPlayer**, **leaguehustlestatsteam/HustleStatsTeam**
+CONTESTED_SHOTS_2PT | The number of times a player or team contests a two-point shot | **leaguehustlestatsplayer/HustleStatsPlayer**, **leaguehustlestatsteam/HustleStatsTeam**
+CONTESTED_SHOTS_3PT | The number of times a player or team contests a three-point shot | **leaguehustlestatsplayer/HustleStatsPlayer**, **leaguehustlestatsteam/HustleStatsTeam**
+[DEF_BOXOUTS](https://www.nba.com/stats/help/glossary/#boxouts) | The number of defensive boxouts by a player or team | **leaguehustlestatsplayer/HustleStatsPlayer**, **leaguehustlestatsteam/HustleStatsTeam**
+[DEF_LOOSE_BALLS_RECOVERED](https://www.nba.com/stats/help/glossary/#loose_balls_recovered) | Loose balls recovered while on defense | **leaguehustlestatsplayer/HustleStatsPlayer**, **leaguehustlestatsteam/HustleStatsTeam**
+[DEFLECTIONS](https://www.nba.com/stats/help/glossary/#deflections) | The number of times a player or team touches a non-shot attempt | **leaguehustlestatsplayer/HustleStatsPlayer**, **leaguehustlestatsteam/HustleStatsTeam**
 [G](https://stats.nba.com/help/glossary/#g) | Games | **leaguehustlestatsplayer/HustleStatsPlayer**
-[LOOSE_BALLS_RECOVERED](https://www.nba.com/stats/help/glossary/#loose_balls_recovered) | Loose balls recovered | **leaguehustlestatsplayer/HustleStatsPlayer**
-[MIN](https://stats.nba.com/help/glossary/#min) | Minutes played | **leaguehustlestatsplayer/HustleStatsPlayer**
-[OFF_BOXOUTS](https://www.nba.com/stats/help/glossary/#boxouts) | The number of offensive boxouts by a player or team | **leaguehustlestatsplayer/HustleStatsPlayer**
-[OFF_LOOSE_BALLS_RECOVERED](https://www.nba.com/stats/help/glossary/#loose_balls_recovered) | Loose balls recovered while on offense | **leaguehustlestatsplayer/HustleStatsPlayer**
-[PCT_BOX_OUTS_DEF](https://www.nba.com/stats/help/glossary/#boxouts) | The percentage of boxouts on potential defensive rebounds | **leaguehustlestatsplayer/HustleStatsPlayer**
-[PCT_BOX_OUTS_OFF](https://www.nba.com/stats/help/glossary/#boxouts) | The percentage of boxouts on potential offensive rebounds | **leaguehustlestatsplayer/HustleStatsPlayer**
+[LOOSE_BALLS_RECOVERED](https://www.nba.com/stats/help/glossary/#loose_balls_recovered) | Loose balls recovered | **leaguehustlestatsplayer/HustleStatsPlayer**, **leaguehustlestatsteam/HustleStatsTeam**
+[MIN](https://stats.nba.com/help/glossary/#min) | Minutes played | **leaguehustlestatsplayer/HustleStatsPlayer**, **leaguehustlestatsteam/HustleStatsTeam**
+[OFF_BOXOUTS](https://www.nba.com/stats/help/glossary/#boxouts) | The number of offensive boxouts by a player or team | **leaguehustlestatsplayer/HustleStatsPlayer**, **leaguehustlestatsteam/HustleStatsTeam**
+[OFF_LOOSE_BALLS_RECOVERED](https://www.nba.com/stats/help/glossary/#loose_balls_recovered) | Loose balls recovered while on offense | **leaguehustlestatsplayer/HustleStatsPlayer**, **leaguehustlestatsteam/HustleStatsTeam**
+[PCT_BOX_OUTS_DEF](https://www.nba.com/stats/help/glossary/#boxouts) | The percentage of boxouts on potential defensive rebounds | **leaguehustlestatsplayer/HustleStatsPlayer**, **leaguehustlestatsteam/HustleStatsTeam**
+[PCT_BOX_OUTS_OFF](https://www.nba.com/stats/help/glossary/#boxouts) | The percentage of boxouts on potential offensive rebounds | **leaguehustlestatsplayer/HustleStatsPlayer**, **leaguehustlestatsteam/HustleStatsTeam**
 [PCT_BOX_OUTS_REB](https://www.nba.com/stats/help/glossary/#boxouts) | The percentage of rebounds secured by a player on boxouts by the same player | **leaguehustlestatsplayer/HustleStatsPlayer**
 [PCT_BOX_OUTS_TEAM_REB](https://www.nba.com/stats/help/glossary/#boxouts) | The percentage of rebounds secured on team boxouts | **leaguehustlestatsplayer/HustleStatsPlayer**
-[PCT_LOOSE_BALLS_RECOVERED](https://www.nba.com/stats/help/glossary/#loose_balls_recovered) | Percentage of available loose balls recovered | **leaguehustlestatsplayer/HustleStatsPlayer**
-[PCT_LOOSE_BALLS_RECOVERED_DEF](https://www.nba.com/stats/help/glossary/#loose_balls_recovered) | Percentage of available defensive loose balls recovered | **leaguehustlestatsplayer/HustleStatsPlayer**
-[PCT_LOOSE_BALLS_RECOVERED_OFF](https://www.nba.com/stats/help/glossary/#loose_balls_recovered) | Percentage of available offensive loose balls recovered | **leaguehustlestatsplayer/HustleStatsPlayer**
+[PCT_LOOSE_BALLS_RECOVERED](https://www.nba.com/stats/help/glossary/#loose_balls_recovered) | Percentage of available loose balls recovered | **leaguehustlestatsplayer/HustleStatsPlayer**, **leaguehustlestatsteam/HustleStatsTeam**
+[PCT_LOOSE_BALLS_RECOVERED_DEF](https://www.nba.com/stats/help/glossary/#loose_balls_recovered) | Percentage of available defensive loose balls recovered | **leaguehustlestatsplayer/HustleStatsPlayer**, **leaguehustlestatsteam/HustleStatsTeam**
+[PCT_LOOSE_BALLS_RECOVERED_OFF](https://www.nba.com/stats/help/glossary/#loose_balls_recovered) | Percentage of available offensive loose balls recovered | **leaguehustlestatsplayer/HustleStatsPlayer**, **leaguehustlestatsteam/HustleStatsTeam**
 PLAYER_ID | Unique player identifier | **leaguehustlestatsplayer/HustleStatsPlayer**
 PLAYER_NAME | Player first and last name | **leaguehustlestatsplayer/HustleStatsPlayer**
-[SCREEN_ASSISTS](https://www.nba.com/stats/help/glossary/#sast) | The number of times a player or team sets a screen for a teammate that immediately makes a field goal | **leaguehustlestatsplayer/HustleStatsPlayer**
-SCREEN_AST_PTS | The number of points scored on screen assists by a player or team | **leaguehustlestatsplayer/HustleStatsPlayer**
-TEAM_ID | Unique team identifier | **leaguehustlestatsplayer/HustleStatsPlayer**
+[SCREEN_ASSISTS](https://www.nba.com/stats/help/glossary/#sast) | The number of times a player or team sets a screen for a teammate that immediately makes a field goal | **leaguehustlestatsplayer/HustleStatsPlayer**, **leaguehustlestatsteam/HustleStatsTeam**
+SCREEN_AST_PTS | The number of points scored on screen assists by a player or team | **leaguehustlestatsplayer/HustleStatsPlayer**, **leaguehustlestatsteam/HustleStatsTeam**
+TEAM_ID | Unique team identifier | **leaguehustlestatsplayer/HustleStatsPlayer**, **leaguehustlestatsteam/HustleStatsTeam**
 TEAM_ABBREVIATION | Abbreviated team identifier | **leaguehustlestatsplayer/HustleStatsPlayer**
+TEAM_NAME | Team name | **leaguehustlestatsteam/HustleStatsTeam**
