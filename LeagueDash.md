@@ -55,6 +55,8 @@ DistanceRange | distance_range | String indicating the size/type of the distance
 DefenseCategory | defense_category | String indicating the shot type of defensive data to be returned | 'Overall', '3 Pointers', '2 Pointers', 'Less Than 6Ft', 'Less Than 10Ft', 'Greater Than 15Ft' | 'leaguedashptdefend', 'leaguedashptteamdefend'
 PlayerOrTeam | player_or_team | String indicating whether data returned is for 'Player' or 'Team' leaders | 'Player', 'Team' | 'leaguedashptstats'
 PtMeasureType | pt_measure_type | String indicating the type of player tracking data desired | "SpeedDistance", "Drives", "Defense", "CatchShoot", "Passing", "Possessions", "PullUpShot", "Rebounding", "Efficiency", "ElbowTouch", "PostTouch", "PaintTouch" | 'leaguedashptstats'
+PORound | po_round | Playoff round | 1, 2, 3, 4 | 'leaguedashlineups', 'leaguedashplayerclutch', 'leaguedashteamclutch', 'leaguedashplayershotlocations', 'leaguedashplayerstats', 'leaguedashteamstats', 'leaguedashteamshotlocations'
+ShotClockRange | shot_clock_rank | Shot clock range | "24-22", "22-18", "18-15", "15-7", "7-4", "4-0" | 'leaguedashlineups', 'leaguedashplayerclutch', 'leaguedashteamclutch', 'leaguedashplayershotlocations', 'leaguedashplayerstats', 'leaguedashteamstats', 'leaguedashteamshotlocations'
 
 ## Features
 
