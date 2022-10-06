@@ -36,6 +36,13 @@ GameScope | game_scope | String indicating the recency of the data to be returne
 PlayerExperience | player_experience | String indicating the level of player experience for data to be returned. An empty string returns data across all levels of player experience | 'Rookie', 'Sophomore', 'Veteran', '' | All
 PlayerPosition | player_position | String indicating the player position for data to be returned. An empty string returns data across all player positions | 'F', 'C', 'G', 'C-F', 'F-C', 'F-G', 'G-F', '' | All
 StarterBench | starters_bench | String indicating whether data should be returned for either or both starters or bench players. An empty string returns data across both starters and bench players | 'Starters', 'Bench', '' | All
+PORound | po_round | Playoff round | 1, 2, 3, 4 | All
+ShotClockRange | shot_clock_rank | Shot clock range | "24-22", "22-18", "18-15", "15-7", "7-4", "4-0" | All
+TwoWay | two_way | Boolean indicating whether to return data for players on two-way contracts | All
+DraftPick | draft_pick | String indicating overall draft pick number | leaguehustlestatsplayer
+DraftYear | draft_year | String indicating draft year | leaguehustlestatsplayer
+Height | height | Player height | leaguehustlestatsplayer
+Weight | weight | Player weight | leaguehustlestatsplayer
 
 The following table contains features returned in each table from all endpoints.
 
