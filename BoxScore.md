@@ -83,7 +83,7 @@ HOME_TEAM_WINS | Number of home team wins | **boxscoresummaryv2/SeasonSeries**
 HUSTLE_STATUS | | **boxscoresummaryv2/AvailableVideo**
 JERSEY_NUM | Jersey number | **boxscoresummaryv2/Officials**, **boxscoresummaryv2/InactivePlayers**
 LARGEST_LEAD | Largest lead in a game | **boxscoresummaryv2/OtherStats**
-LAST_GAME_DATE_EST | Last dame date in YYYY-MM-DD format | **boxscoresummaryv2/LastMeeting**
+LAST_GAME_DATE_EST | Last game date in YYYY-MM-DD format | **boxscoresummaryv2/LastMeeting**
 LAST_GAME_HOME_TEAM_ABBREVIATION | Abbreviated previous home team identifier | **boxscoresummaryv2/LastMeeting**
 LAST_GAME_HOME_TEAM_CITY | Previous home team city | **boxscoresummaryv2/LastMeeting**
 LAST_GAME_HOME_TEAM_ID | Previous unique home team identifier | **boxscoresummaryv2/LastMeeting**
