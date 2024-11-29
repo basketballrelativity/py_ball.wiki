@@ -6,6 +6,7 @@ homepageleaders | Top 5 leaders in a number of statistical categories | HomePage
 homepagev2 | Groups of top 5 leaders in statistical categories related to a given concept | HomePageStat1, HomePageStat2, HomePageStat3, HomePageStat4, HomePageStat5, HomePageStat6, HomePageStat7, HomePageStat8
 leaderstiles | Top 5 leaders in a number of statistical categories, some included in 'homepageleaders' and some not | LeadersTiles, AllTimeSeasonHigh, LastSeasonHigh, LowSeasonHigh
 leagueleaders | Longer list of league leaders in a number of statistical categories | LeagueLeaders
+dunkscoreleaders | Leaderboard of dunks with overall and component grades along with corresponding tracking data | DunkScoreLeaders
 
 ## Parameters
 
@@ -283,3 +284,65 @@ RANK | Rank by `StatCategory` statistic | **leagueleaders/LeagueLeaders**
 [STL](https://stats.nba.com/help/glossary/#stl) | Steals | **leagueleaders/LeagueLeaders**
 TEAM | Abbreviated eam name | **leagueleaders/LeagueLeaders**
 [TOV](https://stats.nba.com/help/glossary/#tov) | Turnovers | **leagueleaders/LeagueLeaders**
+
+### dunkscoreleaders
+
+The following features are available in the **dunkscoreleaders** endpoint. The NBA Stats Glossary doesn't contain definitions for many of these fields, but [this article](https://www.nba.com/news/a-deep-dive-into-how-nba-dunk-score-is-calculated) does a great job of providing a peek behind the curtain.
+
+Column | Definition | Endpoint/Table
+--- | --- | ---
+gameId | Unique game identifier | **dunkscoreleaders/DunkScoreLeaders**
+gameDate | Game date in MM/DD/YYYY format | **dunkscoreleaders/DunkScoreLeaders**
+matchup | Abbreviated away team identifier @ home team identifier | **dunkscoreleaders/DunkScoreLeaders**
+period | Current game period | **dunkscoreleaders/DunkScoreLeaders**
+gameClockTime | Play clock time | **dunkscoreleaders/DunkScoreLeaders**
+eventNum | Number indicating the sequence of events in a game | **dunkscoreleaders/DunkScoreLeaders**
+playerId | Unique identifier for the dunker | **dunkscoreleaders/DunkScoreLeaders**
+playerName | Dunker's name | **dunkscoreleaders/DunkScoreLeaders**
+firstName | Dunker's first name | **dunkscoreleaders/DunkScoreLeaders**
+lastName | Dunker's last name | **dunkscoreleaders/DunkScoreLeaders**
+teamId | Unqiue identifier of the dunker's team | **dunkscoreleaders/DunkScoreLeaders**
+teamName | Dunker's team name | **dunkscoreleaders/DunkScoreLeaders**
+teamCity | Dunker's team city | **dunkscoreleaders/DunkScoreLeaders**
+teamAbbreviation | Dunker's team abbreviation | **dunkscoreleaders/DunkScoreLeaders**
+dunkScore | Overall score for a dunk | **dunkscoreleaders/DunkScoreLeaders**
+jumpSubscore | Subscore for a dunk related to the jump component | **dunkscoreleaders/DunkScoreLeaders**
+powerSubscore | Subscore for a dunk related to the power component | **dunkscoreleaders/DunkScoreLeaders**
+styleSubscore | Subscore for a dunk related to the style component | **dunkscoreleaders/DunkScoreLeaders**
+defensiveContestSubscore | Subscore for a dunk related to the defensive contest component | **dunkscoreleaders/DunkScoreLeaders**
+maxBallHeight | The peak height of the center of the ball during the dunk | **dunkscoreleaders/DunkScoreLeaders**
+ballSpeedThroughRim | How fast the ball is moving as it passes through the rim | **dunkscoreleaders/DunkScoreLeaders**
+playerVertical | Based on the mid-hip height when the player’s jumping foot leaves the ground versus their peak mid-hip height during the jump | **dunkscoreleaders/DunkScoreLeaders**
+hangTime | How long the dunker is airborne | **dunkscoreleaders/DunkScoreLeaders**
+takeoffDistance | The distance from the hoop at the point of takeoff. If the player jumps from one foot, it’s measured from the jumping foot’s big toe. If the player jumps from two feet, it’s measured from the midpoint between the big toes | **dunkscoreleaders/DunkScoreLeaders**
+reverseDunk | Boolean indicator for a reverse dunk | **dunkscoreleaders/DunkScoreLeaders**
+dunk360 | Boolean indicator for a 360 dunk | **dunkscoreleaders/DunkScoreLeaders**
+throughTheLegs | Boolean indicator for a through-the-legs dunk | **dunkscoreleaders/DunkScoreLeaders**
+alleyOop | Boolean indicator for a alley-oop dunk | **dunkscoreleaders/DunkScoreLeaders**
+tipIn | Boolean indicator for a tip-in dunk | **dunkscoreleaders/DunkScoreLeaders**
+selfOop | Boolean indicator for a self-oop dunk | **dunkscoreleaders/DunkScoreLeaders**
+playerRotation | Unconfirmed, but rotation of the dunker in degrees | **dunkscoreleaders/DunkScoreLeaders**
+playerLateralSpeed | Lateral speed of the dunker (unsure about the units) | **dunkscoreleaders/DunkScoreLeaders**
+ballDistanceTraveled | The distance the ball travels over the course of the dunk, minus the takeoff distance. This captures many flashy motions often performed during dunks: Windmill, Double Clutch, Behind the back, etc. | **dunkscoreleaders/DunkScoreLeaders**
+ballReachBack | The furthest distance between the player’s head and the ball as it is pulled back from the hoop | **dunkscoreleaders/DunkScoreLeaders**
+totalBallAcceleration | The total acceleration of the ball toward the hoop, accounting for the force the player applies during the dunk | **dunkscoreleaders/DunkScoreLeaders**
+dunkingHand | String indicating whether the dunk used the right, left, or both hand(s) | **dunkscoreleaders/DunkScoreLeaders**
+jumpingFoot | String indicating whether the dunker used the right, left, or both foot/feet | **dunkscoreleaders/DunkScoreLeaders**
+passLength | Length of the pass to the dunker in feet | **dunkscoreleaders/DunkScoreLeaders**
+catchingHand | String indicating whether the dunker caught a pass with the right, left, or both hand(s) | **dunkscoreleaders/DunkScoreLeaders**
+catchDistance | Distance of the dunker from the rim at the moment of catching the pass | **dunkscoreleaders/DunkScoreLeaders**
+lateralCatchDistance | Lateral distance of the dunker from the rim at the moment of catching the pass | **dunkscoreleaders/DunkScoreLeaders**
+passerId | Unique identifier for the passer | **dunkscoreleaders/DunkScoreLeaders**
+passerName | Passer's name | **dunkscoreleaders/DunkScoreLeaders**
+passerFirstName | Passer's first name | **dunkscoreleaders/DunkScoreLeaders**
+passerLastName | Passer's last name | **dunkscoreleaders/DunkScoreLeaders**
+passReleasePoint | x, y, z coordinates of the pass | **dunkscoreleaders/DunkScoreLeaders**
+shooterId | Unique identifier for the passer | **dunkscoreleaders/DunkScoreLeaders**
+shooterName | Passer's name | **dunkscoreleaders/DunkScoreLeaders**
+shooterFirstName | Passer's first name | **dunkscoreleaders/DunkScoreLeaders**
+shooterLastName | Passer's last name | **dunkscoreleaders/DunkScoreLeaders**
+shotReleasePoint | x, y, z coordinates of the shot | **dunkscoreleaders/DunkScoreLeaders**
+shotLength | Distance of the shot | **dunkscoreleaders/DunkScoreLeaders**
+defensiveContestLevel | A combined measure of (1) how close the defender’s body is to the dunker and how directly they are positioned between the dunker and the hoop, and (2) how close the defender’s hand is to the ball, with slight weighting towards the ball-hand-rim angle. If the defender is under or beyond the hoop, they are penalized | **dunkscoreleaders/DunkScoreLeaders**
+possibleAttemptedCharge | Boolean indicating whether the defender attempted to draw an offensive charging | **dunkscoreleaders/DunkScoreLeaders**
+videoAvailable | Boolean indicating whether video is available | **dunkscoreleaders/DunkScoreLeaders**
